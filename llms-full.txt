@@ -30,18 +30,19 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #815 (`HostBackend` / `VICTORY_HOST`)**: Host backend selection switch (`d3d12` / `metal`) behind `HostBackend` (merged).
 - **PR #864 (`HostGraphics`)**: Fixed-function rasterizer/output state, vertex/index buffer bindings, draws, and mesh dispatches (merged).
 - **PR #865 (`HostRenderTargets`)**: Output-merger target binding and RTV/DSV/UAV clears (merged).
+- **PR #866 (`HostExecution`)**: Shader-visible descriptor heap binding, `ExecuteIndirect`, and MSAA resolves (merged in `ac81d1a`).
 
-### Active CI-Green PR Stack (`#866`–`#892`)
-- **PR #866 (`HostExecution`, Ready)**: Shader-visible descriptor heap binding, `ExecuteIndirect`, and MSAA resolves.
-- **PR #867 (`HostGraphicsBindings`, Draft)**: Graphics root arguments and compute/graphics descriptor tables.
+### Active PR Stack (`#867`–`#910`)
+- **PR #867 (`HostGraphicsBindings`, Ready & CI Green)**: Graphics root arguments and compute/graphics descriptor tables.
 - **PR #868 (`HostDescriptors`, Draft)**: Descriptor heap creation, handle increments, batched/simple descriptor copies, null samplers, and raw buffer views.
 - **PR #877 (`HostPipelines` Part 2, Draft)**: Graphics and mesh pipeline creation behind `HostPipelines`.
 - **PR #879 (`HostDescriptors` Views, Draft)**: Typed SRV/UAV and sampler view creation behind `HostDescriptors`.
 - **PR #883 (`HostAmbient` / Helper Passes, Draft)**: Ambient compute passes and helper pipelines behind backend traits.
 - **PR #892 (`Indirect & Clear`, Draft)**: Routing `indirect::bound_with` and `list::clear_rtv` through backend traits.
+- **PR #910 (`MetalHost & Zero-Copy Title Memory`, Draft)**: `MetalHost` backend scaffold implementing `HostBackend`, `HostGpu`, and zero-copy `HostMemory::title_buffer` (`newBufferWithBytesNoCopy`) on Apple Silicon unified memory via `winemetal`.
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (42 verified commits + live PR metadata): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (53 verified commits + live PR metadata): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
