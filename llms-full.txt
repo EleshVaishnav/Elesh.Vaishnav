@@ -10,44 +10,43 @@ https://github.com/EleshVaishnav
 
 ## About
 
-Elesh Vaishnav is a student developer from Jodhpur, Rajasthan, India.
+Elesh Vaishnav (GitHub: `EleshVaishnav`) is a student AI, Computer Vision, and Rust Systems/GPU developer from Jodhpur, Rajasthan, India.
 
-His interests include:
-- Artificial Intelligence
-- Machine Learning
-- Mathematics
-- Web Development
-- Computer Vision
-- Automation
-- Software Engineering
+His work spans:
+- Artificial Intelligence, Machine Learning, and Generative AI
+- Computer Vision (YOLO, OpenCV)
+- Rust GPU & Systems Engineering (Direct3D 12 to Apple Silicon Metal backend traits)
+- Web Development and Developer Automation
+
+## Open-Source GPU & Systems Work: VIctory-macOS / VIne
+
+Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor in `pragyaangaur/VIctory-macOS` (mirrored and documented in `https://github.com/EleshVaishnav/VIne`), decoupling D3D12.X translation from Windows Direct3D 12 so an Apple Silicon Metal backend can run behind unified traits:
+
+### Merged Upstream (`pragyaangaur/VIctory-macOS` `main`)
+- **PR #807 (`HostPipelines`)**: Root signature and compute pipeline creation behind `HostPipelines`.
+- **PR #793 (`HostCompute`)**: Compute dispatches, root constants/views, and command recording behind `HostCompute`.
+- **PR #795 (`HostTextures`)**: Texture copies and texture state barriers behind `HostTextures`.
+- **PR #812 (`HostPresent`)**: Frame presentation and compositor overlays behind `HostPresent`.
+- **PR #815 (`HostBackend` / `VICTORY_HOST`)**: Host backend selection switch (`d3d12` / `metal`) behind `HostBackend`.
+
+### Active Follow-Up Queue (`#864`–`#868`)
+- **PR #864 (`HostGraphics`)**: Fixed-function rasterizer/output state, vertex/index buffer bindings, draws, and mesh dispatches.
+- **PR #865 (`HostRenderTargets`)**: Output-merger target binding and RTV/DSV/UAV clears.
+- **PR #866 (`HostExecution`)**: Shader-visible descriptor heap binding, `ExecuteIndirect`, and MSAA resolves.
+- **PR #867 (`HostGraphicsBindings`)**: Graphics root arguments and compute/graphics descriptor tables.
+- **PR #868 (`HostDescriptors`)**: Descriptor heap creation, handle increments, batched/simple descriptor copies, null samplers, and raw buffer views.
+- **Planned Next**: `HostPipelines` part 2 (graphics and mesh/stream pipeline creation in `pipeline/host.rs`), followed by typed/texture descriptor views.
 
 ## Skills
 
-Programming:
-- JavaScript
-- HTML
-- CSS
-- Python
+Programming & Systems:
+- Rust, Python, JavaScript, HTML, CSS
 
-Technologies:
-- Git
-- GitHub
-- GitHub Pages
-- OpenCV
-- TensorFlow
-- PyTorch
+GPU & Graphics:
+- Direct3D 12, Apple Metal architecture, CrossOver Wine / D3DMetal testing
 
-## Projects
-
-This portfolio showcases software projects, AI experiments, and web development work created by Elesh Vaishnav.
-
-Topics include:
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Interactive Web Applications
-- Research
-- Automation
+AI & Tools:
+- YOLO, OpenCV, PyTorch, TensorFlow, Ollama, Git, GitHub, GitHub Pages
 
 ## Contact
 
@@ -57,22 +56,12 @@ https://eleshvaishnav.github.io/Eleshvaishnav/
 GitHub:
 https://github.com/EleshVaishnav
 
+VIne Repository:
+https://github.com/EleshVaishnav/VIne
+
+Email:
+eleshvaish01@gmail.com
+
 ## Keywords
 
-Elesh Vaishnav
-Elesh
-AI Developer
-Student Developer
-Machine Learning
-Artificial Intelligence
-Portfolio
-Web Developer
-Computer Vision
-Python
-JavaScript
-GitHub
-GitHub Pages
-Jodhpur
-India
-Research
-Software Engineering
+Elesh Vaishnav, EleshVaishnav, Elesh, VIctory-macOS, VIne, Rust GPU Developer, Direct3D 12, Apple Silicon Metal, AI Developer, Computer Vision, Jodhpur, India

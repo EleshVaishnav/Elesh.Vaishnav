@@ -1,34 +1,30 @@
 # Elesh Vaishnav
 
-Official portfolio of Elesh Vaishnav.
-
-Student developer from Jodhpur, Rajasthan, India.
+Official portfolio of Elesh Vaishnav — AI, Computer Vision, and Rust Systems/GPU Developer from Jodhpur, Rajasthan, India.
 
 Interests:
-- Artificial Intelligence
-- Machine Learning
-- Mathematics
-- Web Development
-- Computer Vision
-- Research
+- Artificial Intelligence & Machine Learning
+- Computer Vision (YOLO, OpenCV)
+- Rust Systems & GPU Backend Engineering (Direct3D 12, Apple Silicon Metal)
+- Interactive Web Development & Research
 
 ## Main Pages
 
-- Home: https://eleshvaishnav.github.io/Elesh.Vaishnav/
-- About: https://eleshvaishnav.github.io/Elesh.Vaishnav/#about
-- Projects: https://eleshvaishnav.github.io/Elesh.Vaishnav/#projects
-- Contact: https://eleshvaishnav.github.io/Elesh.Vaishnav/#contact
+- Home: https://eleshvaishnav.github.io/Eleshvaishnav/
+- About: https://eleshvaishnav.github.io/Eleshvaishnav/#about
+- Skills: https://eleshvaishnav.github.io/Eleshvaishnav/#skills
+- Projects: https://eleshvaishnav.github.io/Eleshvaishnav/#projects
+- Contact: https://eleshvaishnav.github.io/Eleshvaishnav/#contact
 
-## Featured Projects
+## Featured Work
 
-- PARMANA
-- AI Experiments
-- Portfolio Website
+- **VIctory-macOS / VIne (`victory-gpu` Host Backend Abstraction)**: Contributing Rust trait boundaries decoupling Direct3D 12 command recording, compute, textures, pipelines, presentation, backend switching (`VICTORY_HOST`), graphics state/bindings, and descriptors for Apple Silicon Metal (merged PRs `#793`, `#795`, `#807`, `#812`, `#815`; queued PRs `#864`–`#868` in `pragyaangaur/VIctory-macOS`).
+- **PARMANA**: Local real-time agentic AI chatbot using Ollama and Qwen.
+- **Object Detection App**: MIT App Inventor + YOLO Python backend.
 
-## Profiles
+## Profiles & Repositories
 
-GitHub:
-https://github.com/EleshVaishnav
-
-LinkedIn:
-https://linkedin.com/in/...
+- GitHub Profile: https://github.com/EleshVaishnav
+- VIne Repository: https://github.com/EleshVaishnav/VIne
+- Upstream VIctory-macOS PRs: https://github.com/pragyaangaur/VIctory-macOS/pulls?q=is%3Apr+author%3AEleshVaishnav
+- Full Context (`llms-full.txt`): https://eleshvaishnav.github.io/Eleshvaishnav/llms-full.txt
