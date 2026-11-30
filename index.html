@@ -156,6 +156,7 @@ content="https://eleshvaishnav.github.io/Eleshvaishnav/">
       <li><a href="#about" data-text="ABOUT">ABOUT</a></li>
       <li><a href="#skills" data-text="SKILLS">SKILLS</a></li>
       <li><a href="#projects" data-text="PROJECTS">PROJECTS</a></li>
+      <li><a href="#verification" data-text="VERIFICATION">VERIFICATION</a></li>
       <li><a href="#contact" data-text="CONTACT">CONTACT</a></li>
     </ul>
     <div class="nav-status">
@@ -459,6 +460,9 @@ content="https://eleshvaishnav.github.io/Eleshvaishnav/">
           <div class="project-top">
             <span class="project-num">05</span>
             <div class="project-links">
+              <a href="data/victory-verification.json" target="_blank" class="proj-link" title="Verification JSON">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+              </a>
               <a href="https://github.com/EleshVaishnav/VIne" target="_blank" class="proj-link" title="GitHub (VIne)">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.48.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.004 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
               </a>
@@ -466,7 +470,7 @@ content="https://eleshvaishnav.github.io/Eleshvaishnav/">
           </div>
           <h3 class="project-title">VICTORY-MACOS / VINE (GPU BACKEND)</h3>
           <p class="project-desc">
-            Open-source Rust systems &amp; GPU backend contributor to VIctory-macOS (Direct3D 12 to Apple Silicon Metal abstraction): merged HostPipelines, HostCompute, HostTextures, HostPresent, and VICTORY_HOST selection (#793, #795, #807, #812, #815), with HostGraphics, HostRenderTargets, HostExecution, HostGraphicsBindings, and HostDescriptors queued (#864–#868).
+            Open-source Rust systems &amp; GPU backend contributor to VIctory-macOS (Direct3D 12 to Apple Silicon Metal abstraction): landed HostPipelines, HostCompute, HostTextures, HostPresent, VICTORY_HOST, HostGraphics, and HostRenderTargets upstream (#793, #795, #807, #812, #815, #864, #865), with HostExecution (#866 Ready) and CI-green stack #867, #868, #877, #879, #883, #892 active. <a href="#verification" class="inline-verif-link">[Live Log &amp; JSON]</a>
           </p>
           <div class="project-stack">
             <span>Rust</span>
@@ -480,11 +484,55 @@ content="https://eleshvaishnav.github.io/Eleshvaishnav/">
 
     </div>
   </section>
+
+  <!-- VERIFICATION LOG -->
+  <section id="verification">
+    <div class="section-header">
+      <span class="section-num">04.</span>
+      <h2 class="section-title">VERIFICATION_LOG<span class="blink">;</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="victory-toolbar">
+      <p class="victory-subtitle">
+        <span class="highlight">//</span> Upstream PR stack in
+        <a href="https://github.com/pragyaangaur/VIctory-macOS/pulls?q=is%3Apr+author%3AEleshVaishnav" target="_blank" rel="noopener">pragyaangaur/VIctory-macOS</a>
+        &amp; sanitized local CI verification runs backed by
+        <a href="data/victory-verification.json" target="_blank" rel="noopener">data/victory-verification.json</a>.
+      </p>
+      <div class="victory-actions">
+        <a href="data/victory-verification.json" target="_blank" rel="noopener" class="victory-btn">VIEW JSON ↗</a>
+        <a href="data/victory-verification.json" download="victory-verification.json" class="victory-btn">DOWNLOAD JSON ↓</a>
+        <button type="button" id="toggle-raw-json" class="victory-btn">PREVIEW RAW JSON</button>
+      </div>
+    </div>
+
+    <div id="victory-summary" class="victory-summary-grid">
+      <div class="victory-loading">Loading verification telemetry...</div>
+    </div>
+
+    <pre id="victory-raw-json" class="victory-raw-json" hidden></pre>
+
+    <div class="victory-subhead">
+      <span class="victory-subhead-label">&gt; UPSTREAM PULL REQUESTS</span>
+      <span id="victory-pr-meta" class="victory-subhead-meta"></span>
+    </div>
+    <div id="victory-prs" class="pr-grid"></div>
+
+    <div class="victory-subhead">
+      <span class="victory-subhead-label">&gt; VERIFIED COMMIT RUNS</span>
+      <span id="victory-commit-meta" class="victory-subhead-meta"></span>
+    </div>
+    <div id="victory-commits" class="commit-list"></div>
+    <div class="victory-more-wrap">
+      <button type="button" id="victory-show-all-commits" class="victory-btn" hidden>SHOW ALL COMMITS</button>
+    </div>
+  </section>
  
   <!-- CONTACT -->
   <section id="contact">
     <div class="section-header">
-      <span class="section-num">04.</span>
+      <span class="section-num">05.</span>
       <h2 class="section-title">CONTACT<span class="blink">;</span></h2>
       <div class="section-line"></div>
     </div>

@@ -294,3 +294,179 @@
   style.textContent = '@keyframes ripple-anim { to { transform:scale(3); opacity:0; } }';
   document.head.appendChild(style);
 })();
+
+
+// ── VICTORY VERIFICATION TELEMETRY ─────────────────────────────
+(function initVictoryVerification() {
+  const summaryEl = document.getElementById('victory-summary');
+  const prsEl = document.getElementById('victory-prs');
+  const commitsEl = document.getElementById('victory-commits');
+  const prMetaEl = document.getElementById('victory-pr-meta');
+  const commitMetaEl = document.getElementById('victory-commit-meta');
+  const toggleRawBtn = document.getElementById('toggle-raw-json');
+  const rawPre = document.getElementById('victory-raw-json');
+  const showAllBtn = document.getElementById('victory-show-all-commits');
+
+  if (!summaryEl || !prsEl || !commitsEl) return;
+
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[ch]));
+
+  const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//i.test(u) ? u : '#');
+
+  let cachedData = null;
+  let showAllCommits = false;
+
+  if (toggleRawBtn && rawPre) {
+    toggleRawBtn.addEventListener('click', () => {
+      const opening = rawPre.hasAttribute('hidden');
+      if (opening && !rawPre.textContent && cachedData) {
+        rawPre.textContent = JSON.stringify(cachedData, null, 2);
+      }
+      rawPre.toggleAttribute('hidden');
+      toggleRawBtn.textContent = opening ? 'HIDE RAW JSON' : 'PREVIEW RAW JSON';
+    });
+  }
+
+  function renderCommits(commits) {
+    const sorted = [...commits].sort((a, b) =>
+      String(b.verified_at || b.committed_at || '').localeCompare(
+        String(a.verified_at || a.committed_at || '')
+      )
+    );
+    const visible = showAllCommits ? sorted : sorted.slice(0, 10);
+
+    commitsEl.innerHTML = visible.map((c) => {
+      const checks = Array.isArray(c.checks) ? c.checks : [];
+      const pills = checks.map((ck) => {
+        const st = String(ck.status || '').toLowerCase();
+        const cls = st === 'pass' || st === 'passed' || st === 'ok' ? 'pass' : (st ? 'fail' : '');
+        const dur = ck.duration_s != null ? ` (${Number(ck.duration_s).toFixed(1)}s)` : '';
+        return `<span class="check-pill ${cls}">${esc(ck.label || ck.name)}: ${esc(ck.status || 'unknown')}${esc(dur)}</span>`;
+      }).join('');
+      const overallCls = String(c.status || '').toLowerCase() === 'pass' ? 'ci-pass' : 'ci-other';
+      const ts = (c.verified_at || c.committed_at || '').slice(0, 19).replace('T', ' ');
+      return `
+        <article class="commit-entry">
+          <div class="commit-head">
+            <span class="commit-sha">${esc(c.short_sha || (c.sha || '').slice(0, 7))} · <span class="pr-badge ${overallCls}">${esc(String(c.status || '').toUpperCase())}</span></span>
+            <span class="commit-branch">${esc(c.branch || '')}${ts ? ' · ' + esc(ts) : ''}</span>
+          </div>
+          <div class="commit-subject">${esc(c.subject || '')}</div>
+          <div class="check-pills">${pills}</div>
+        </article>
+      `;
+    }).join('');
+
+    if (showAllBtn) {
+      if (sorted.length > 10) {
+        showAllBtn.removeAttribute('hidden');
+        showAllBtn.textContent = showAllCommits
+          ? 'SHOW TOP 10 COMMITS'
+          : `SHOW ALL ${sorted.length} COMMITS`;
+      } else {
+        showAllBtn.setAttribute('hidden', '');
+      }
+    }
+  }
+
+  fetch('data/victory-verification.json')
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((data) => {
+      cachedData = data;
+      const prs = Array.isArray(data.pull_requests) ? data.pull_requests : [];
+      const commits = Array.isArray(data.commits) ? data.commits : [];
+      const env = data.environment || {};
+
+      const landedCount = prs.filter((p) => p.landed_upstream || p.state === 'MERGED').length;
+      const openPrs = prs.filter((p) => p.state === 'OPEN');
+      const openCiGreen = openPrs.filter((p) => p.ci === 'SUCCESS').length;
+      const readyOpen = openPrs.filter((p) => !p.is_draft).length;
+      const passedCommits = commits.filter((c) => String(c.status || '').toLowerCase() === 'pass').length;
+
+      summaryEl.innerHTML = `
+        <div class="victory-stat">
+          <div class="victory-stat-value">${esc(landedCount)}</div>
+          <div class="victory-stat-label">Landed Upstream</div>
+          <div class="victory-stat-sub">${esc(data.upstream_repo || 'VIctory-macOS')}</div>
+        </div>
+        <div class="victory-stat">
+          <div class="victory-stat-value">${esc(openPrs.length)}</div>
+          <div class="victory-stat-label">Open PR Stack</div>
+          <div class="victory-stat-sub">${esc(readyOpen)} Ready · ${esc(openCiGreen)}/${esc(openPrs.length)} CI Green</div>
+        </div>
+        <div class="victory-stat">
+          <div class="victory-stat-value">${esc(commits.length)}</div>
+          <div class="victory-stat-label">Verified Commits</div>
+          <div class="victory-stat-sub">${esc(passedCommits)}/${esc(commits.length)} Passed Local Suite</div>
+        </div>
+        <div class="victory-stat">
+          <div class="victory-stat-value">${esc(env.chip || 'Apple Silicon')}</div>
+          <div class="victory-stat-label">Test Rig</div>
+          <div class="victory-stat-sub">${esc(env.ram || '')} · macOS ${esc(env.macos || '')}</div>
+        </div>
+      `;
+
+      if (prMetaEl) {
+        prMetaEl.textContent = `${prs.length} tracked PRs · updated ${(data.updated_at || '').slice(0, 10)}`;
+      }
+      if (commitMetaEl) {
+        commitMetaEl.textContent = `${commits.length} runs logged · host-verified Rust/Cargo checks`;
+      }
+
+      const sortedPrs = [...prs].sort((a, b) => Number(b.number) - Number(a.number));
+      prsEl.innerHTML = sortedPrs.map((pr) => {
+        let stateLabel = pr.state || 'OPEN';
+        let stateCls = 'ready';
+        if (pr.state === 'MERGED' || pr.landed_upstream) {
+          stateLabel = pr.state === 'MERGED' ? 'MERGED' : 'LANDED';
+          stateCls = 'merged';
+        } else if (pr.is_draft) {
+          stateLabel = 'DRAFT';
+          stateCls = 'draft';
+        } else {
+          stateLabel = 'READY';
+          stateCls = 'ready';
+        }
+
+        const ciCls = pr.ci === 'SUCCESS' ? 'ci-pass' : 'ci-other';
+        const landedNote = pr.landed_commit ? `landed ${esc(pr.landed_commit)}` : esc((pr.head_sha || '').slice(0, 7));
+
+        return `
+          <a class="pr-card" href="${esc(safeUrl(pr.url))}" target="_blank" rel="noopener">
+            <div class="pr-card-top">
+              <span class="pr-num">#${esc(pr.number)}</span>
+              <div class="pr-badges">
+                <span class="pr-badge ${stateCls}">${esc(stateLabel)}</span>
+                <span class="pr-badge ${ciCls}">CI ${esc(pr.ci || 'PENDING')}</span>
+              </div>
+            </div>
+            <div class="pr-title">${esc(pr.title || '')}</div>
+            <div class="pr-meta">
+              <span>${esc(pr.branch || '')}</span>
+              <span>${landedNote}</span>
+            </div>
+          </a>
+        `;
+      }).join('');
+
+      renderCommits(commits);
+      if (showAllBtn) {
+        showAllBtn.addEventListener('click', () => {
+          showAllCommits = !showAllCommits;
+          renderCommits(commits);
+        });
+      }
+    })
+    .catch((err) => {
+      summaryEl.innerHTML = `<div class="victory-error">Failed to load verification telemetry (${esc(err.message)}). <a href="data/victory-verification.json" target="_blank" rel="noopener" style="color:var(--green);text-decoration:underline;">Open raw JSON</a>.</div>`;
+    });
+})();

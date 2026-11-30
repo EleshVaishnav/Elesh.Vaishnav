@@ -22,20 +22,26 @@ His work spans:
 
 Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor in `pragyaangaur/VIctory-macOS` (mirrored and documented in `https://github.com/EleshVaishnav/VIne`), decoupling D3D12.X translation from Windows Direct3D 12 so an Apple Silicon Metal backend can run behind unified traits:
 
-### Merged Upstream (`pragyaangaur/VIctory-macOS` `main`)
-- **PR #807 (`HostPipelines`)**: Root signature and compute pipeline creation behind `HostPipelines`.
-- **PR #793 (`HostCompute`)**: Compute dispatches, root constants/views, and command recording behind `HostCompute`.
-- **PR #795 (`HostTextures`)**: Texture copies and texture state barriers behind `HostTextures`.
-- **PR #812 (`HostPresent`)**: Frame presentation and compositor overlays behind `HostPresent`.
-- **PR #815 (`HostBackend` / `VICTORY_HOST`)**: Host backend selection switch (`d3d12` / `metal`) behind `HostBackend`.
+### Landed Upstream (`pragyaangaur/VIctory-macOS` `main`)
+- **PR #807 (`HostPipelines`)**: Root signature and compute pipeline creation behind `HostPipelines` (merged).
+- **PR #793 (`HostCompute`)**: Compute dispatches, root constants/views, and command recording behind `HostCompute` (merged).
+- **PR #795 (`HostTextures`)**: Texture copies and texture state barriers behind `HostTextures` (landed upstream in `119f7c3`).
+- **PR #812 (`HostPresent`)**: Frame presentation and compositor overlays behind `HostPresent` (landed upstream in `119f7c3`).
+- **PR #815 (`HostBackend` / `VICTORY_HOST`)**: Host backend selection switch (`d3d12` / `metal`) behind `HostBackend` (merged).
+- **PR #864 (`HostGraphics`)**: Fixed-function rasterizer/output state, vertex/index buffer bindings, draws, and mesh dispatches (merged).
+- **PR #865 (`HostRenderTargets`)**: Output-merger target binding and RTV/DSV/UAV clears (merged).
 
-### Active Follow-Up Queue (`#864`–`#868`)
-- **PR #864 (`HostGraphics`)**: Fixed-function rasterizer/output state, vertex/index buffer bindings, draws, and mesh dispatches.
-- **PR #865 (`HostRenderTargets`)**: Output-merger target binding and RTV/DSV/UAV clears.
-- **PR #866 (`HostExecution`)**: Shader-visible descriptor heap binding, `ExecuteIndirect`, and MSAA resolves.
-- **PR #867 (`HostGraphicsBindings`)**: Graphics root arguments and compute/graphics descriptor tables.
-- **PR #868 (`HostDescriptors`)**: Descriptor heap creation, handle increments, batched/simple descriptor copies, null samplers, and raw buffer views.
-- **Planned Next**: `HostPipelines` part 2 (graphics and mesh/stream pipeline creation in `pipeline/host.rs`), followed by typed/texture descriptor views.
+### Active CI-Green PR Stack (`#866`–`#892`)
+- **PR #866 (`HostExecution`, Ready)**: Shader-visible descriptor heap binding, `ExecuteIndirect`, and MSAA resolves.
+- **PR #867 (`HostGraphicsBindings`, Draft)**: Graphics root arguments and compute/graphics descriptor tables.
+- **PR #868 (`HostDescriptors`, Draft)**: Descriptor heap creation, handle increments, batched/simple descriptor copies, null samplers, and raw buffer views.
+- **PR #877 (`HostPipelines` Part 2, Draft)**: Graphics and mesh pipeline creation behind `HostPipelines`.
+- **PR #879 (`HostDescriptors` Views, Draft)**: Typed SRV/UAV and sampler view creation behind `HostDescriptors`.
+- **PR #883 (`HostAmbient` / Helper Passes, Draft)**: Ambient compute passes and helper pipelines behind backend traits.
+- **PR #892 (`Indirect & Clear`, Draft)**: Routing `indirect::bound_with` and `list::clear_rtv` through backend traits.
+
+### Verification Telemetry JSON
+- Public sanitized verification dataset (42 verified commits + live PR metadata): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
