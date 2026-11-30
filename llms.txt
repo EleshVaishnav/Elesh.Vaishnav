@@ -25,6 +25,7 @@ Interests:
 ## Profiles & Repositories
 
 - GitHub Profile: https://github.com/EleshVaishnav
+- Pinterest: https://www.pinterest.com/eleshvaishnavv/
 - VIne Repository: https://github.com/EleshVaishnav/VIne
 - Upstream VIctory-macOS PRs: https://github.com/pragyaangaur/VIctory-macOS/pulls?q=is%3Apr+author%3AEleshVaishnav
 - Full Context (`llms-full.txt`): https://eleshvaishnav.github.io/Eleshvaishnav/llms-full.txt
