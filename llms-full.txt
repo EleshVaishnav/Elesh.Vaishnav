@@ -56,9 +56,10 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #997 (`twin::copy` & Prelude via Host Traits, Ready)**: Moves `Twin::copy` and `Host::prelude` depth-twin copies/barriers behind `HostCommands + HostTextures + HostCompute` (`RawList` adapter, `HostTextures` Done in `docs/backend.md`).
 - **PR #998 (`ambient_estimate` via `HostTextures`, Ready)**: Routes `ambient_estimate` test texture uploads, readbacks, and state barriers through `HostTextures` (`upload_2d`, `texture`, `sky_texture`, volume/hold copies).
 - **PR #1000 (`host/flight` via Host Traits, Ready)**: Routes remaining `host/flight.rs` test compute dispatches, descriptor heap/table bindings, and buffer copies through `HostExecution`, `HostCompute`, `HostGraphicsBindings`, and `HostCommands`.
+- **PR #1001 (`resource` Tests via `HostTextures`, Ready)**: Routes remaining `resource.rs` GPU readback/alias test texture barriers and `CopyTextureRegion` calls through `HostTextures`.
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (71 verified commits + 31 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (72 verified commits + 32 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
