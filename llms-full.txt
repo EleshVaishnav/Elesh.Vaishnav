@@ -37,6 +37,7 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #879 (`HostDescriptors` Views)**: Typed SRV/UAV and sampler view creation behind `HostDescriptors` (merged).
 - **PR #883 (`HostAmbient` / Helper Passes)**: Ambient compute passes and helper pipelines behind backend traits (merged).
 - **PR #892 (`Indirect & Clear`)**: Routing `indirect::bound_with` and `list::clear_rtv` through backend traits (merged in `081501f`).
+- **PR #987 (`XTaskQueue` Waiter Re-Arming, Fixes #982)**: Re-arms `XTaskQueueRegisterWaiter` sequentially after callback completion, coordinating manual-reset events, unregistration, and queue termination (merged in `711915b`).
 
 ### Open PRs (`pragyaangaur/VIctory-macOS`)
 - **PR #910 (`MetalHost & Zero-Copy Title Memory`, Ready & CI Green)**: `MetalHost` backend scaffold implementing `HostBackend`, `HostGpu`, and zero-copy `HostMemory::title_buffer` (`newBufferWithBytesNoCopy`) on Apple Silicon unified memory via `winemetal`, reusing `Winemetal::new_buffer` and `Winemetal::buffer_over`.
@@ -48,11 +49,11 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #984 (`HostPipelines` & `HostCompute`, Draft & CI Green)**: `MetalRootSignature`, `MetalPipelineState`, and `HostCompute` dispatch encoding with top-level argument buffer packing.
 - **PR #985 (`HostGraphicsBindings` & `HostGraphics`, Draft & CI Green)**: Graphics root arguments, fixed-function pipeline state, vertex/index buffers, draws, and mesh dispatches.
 - **PR #986 (`HostPresent`, Draft & CI Green)**: `CAMetalLayer`-backed frame presentation and headless fallback behind `HostPresent`.
-- **PR #987 (`XTaskQueue` Waiter Re-Arming, Ready & CI Green, Fixes #982)**: Re-arms `XTaskQueueRegisterWaiter` sequentially after callback completion, coordinating manual-reset events, unregistration, and queue termination without concurrent re-entry.
-- **PR #990 (`texback` via `HostTextures`, Ready)**: Parameterizes `texback::record` over `HostTextures` (`TextureCopyLocation` / `TextureFootprint`), eliminating raw `ID3D12GraphicsCommandList` / `transmute_copy` copy setup from GPU-to-CPU tiled texture readback.
+- **PR #990 (`texback` via `HostTextures`, Ready & CI Green)**: Parameterizes `texback::record` over `HostTextures` (`TextureCopyLocation` / `TextureFootprint`), eliminating raw `ID3D12GraphicsCommandList` / `transmute_copy` copy setup from GPU-to-CPU tiled texture readback.
+- **PR #991 (`composite` via Host Traits, Ready)**: Moves `Compositor::record` and composite tests behind `HostExecution`, `HostCompute`, `HostGraphicsBindings`, and `HostTextures`.
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (65 verified commits + 25 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (66 verified commits + 26 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
