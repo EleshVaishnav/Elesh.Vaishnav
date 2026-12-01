@@ -58,9 +58,10 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #1000 (`host/flight` via Host Traits, Ready)**: Routes remaining `host/flight.rs` test compute dispatches, descriptor heap/table bindings, and buffer copies through `HostExecution`, `HostCompute`, `HostGraphicsBindings`, and `HostCommands`.
 - **PR #1001 (`resource` Tests via `HostTextures`, Ready)**: Routes remaining `resource.rs` GPU readback/alias test texture barriers and `CopyTextureRegion` calls through `HostTextures`.
 - **PR #1002 (`present_probe` via Host Traits, Ready)**: Moves `present_probe` back-buffer readback copies, texture state transitions, and render-target clears behind `HostTextures` and `HostRenderTargets`.
+- **PR #1003 (`texture` Shared-Span Deduplication, Ready)**: Adds `SpanClassifier` and `SpanSeen` in `victory-gpu::texture` so subresources sharing a byte span (packed mip tails) scan zeros, check unmapped pages, and compute `blake3::hash` once per unique range across both sync and background worker refresh paths.
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (73 verified commits + 33 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (74 verified commits + 34 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
