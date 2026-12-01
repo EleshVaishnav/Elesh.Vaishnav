@@ -20,7 +20,7 @@ Interests:
 
 ## Featured Work
 
-- **VIctory-macOS / VIne (`victory-gpu` & `victory-hle`)**: Contributing Rust host GPU trait boundaries and Win32/GDK HLE fixes for Apple Silicon Metal (14 trait PRs `#793`, `#795`, `#807`, `#812`, `#815`, `#864`–`#868`, `#877`, `#879`, `#883`, `#892` landed upstream; `#910` and `#987` Ready & CI-green plus stacked Metal implementation Draft PRs `#961`, `#964`, `#968`, `#976`, `#983`–`#986` in `pragyaangaur/VIctory-macOS`).
+- **VIctory-macOS / VIne (`victory-gpu` & `victory-hle`)**: Contributing Rust host GPU trait boundaries and Win32/GDK HLE fixes for Apple Silicon Metal (14 trait PRs `#793`, `#795`, `#807`, `#812`, `#815`, `#864`–`#868`, `#877`, `#879`, `#883`, `#892` landed upstream; `#910`, `#987`, `#990` Ready plus stacked Metal implementation Draft PRs `#961`, `#964`, `#968`, `#976`, `#983`–`#986` in `pragyaangaur/VIctory-macOS`).
 - **PARMANA**: Local real-time agentic AI chatbot using Ollama and Qwen.
 - **Object Detection App**: MIT App Inventor + YOLO Python backend.
 
