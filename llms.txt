@@ -20,7 +20,7 @@ Interests:
 
 ## Featured Work
 
-- **VIctory-macOS / VIne (`victory-gpu` Host Backend Abstraction)**: Contributing Rust trait boundaries decoupling Direct3D 12 command recording, compute, textures, pipelines, presentation, backend switching (`VICTORY_HOST`), graphics state/bindings, and descriptors for Apple Silicon Metal (all 14 trait PRs `#793`, `#795`, `#807`, `#812`, `#815`, `#864`–`#868`, `#877`, `#879`, `#883`, `#892` landed upstream; `#910` `MetalHost` zero-copy title memory Ready & CI-green in `pragyaangaur/VIctory-macOS`).
+- **VIctory-macOS / VIne (`victory-gpu` Host Backend Abstraction)**: Contributing Rust trait boundaries decoupling Direct3D 12 command recording, compute, textures, pipelines, presentation, backend switching (`VICTORY_HOST`), graphics state/bindings, and descriptors for Apple Silicon Metal (14 trait PRs `#793`, `#795`, `#807`, `#812`, `#815`, `#864`–`#868`, `#877`, `#879`, `#883`, `#892` landed upstream; `#910` Ready & CI-green plus stacked implementation Draft PRs `#961`, `#964`, `#968`, `#976`, `#983`–`#986` in `pragyaangaur/VIctory-macOS`).
 - **PARMANA**: Local real-time agentic AI chatbot using Ollama and Qwen.
 - **Object Detection App**: MIT App Inventor + YOLO Python backend.
 

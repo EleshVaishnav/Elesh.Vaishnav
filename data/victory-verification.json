@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "VIctory-macOS",
-  "updated_at": "2026-12-01T09:00:31+0530",
+  "updated_at": "2026-12-01T10:35:39+0530",
   "environment": {
     "chip": "Apple M5",
     "ram": "16 GB",
@@ -206,9 +206,633 @@
       "created_at": "2026-11-30T16:23:05Z",
       "merged_at": null,
       "landed_upstream": false
+    },
+    {
+      "number": 961,
+      "title": "feat(gpu): implement HostCommands and execution for MetalHost",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-commands",
+      "head_sha": "ddf549f6f253b69072a2aa3539ef5494089547c4",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/961",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T03:37:56Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 964,
+      "title": "feat(gpu): implement HostDescriptors argument buffer heaps for MetalHost",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-descriptors",
+      "head_sha": "53ded9e5c890f47d79629a6c0b1e2e0f6086271d",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/964",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T04:09:33Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 968,
+      "title": "feat(gpu): implement HostTextures copy and barrier ops for MetalHost",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-textures",
+      "head_sha": "c78069de2385205405ef6705539588f7ed113b13",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/968",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T04:19:52Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 976,
+      "title": "feat(gpu): implement HostRenderTargets clears and UAV fills for MetalHost",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-render-targets",
+      "head_sha": "b266df5696e1c40de41d650e4f6915531c7b5403",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/976",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T04:39:10Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 983,
+      "title": "feat(gpu): implement HostExecution heap binding and resolves for MetalHost",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-execution",
+      "head_sha": "ffd631d636bb8599944dba2b888ec6f73f1b8b08",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/983",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T04:45:28Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 984,
+      "title": "metal: implement HostPipelines and HostCompute (Part 7)",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-compute",
+      "head_sha": "e526297294a722c98f2a20537d9334eb230355f3",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/984",
+      "ci": "SUCCESS",
+      "created_at": "2026-12-01T04:53:57Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 985,
+      "title": "metal: implement HostGraphicsBindings and HostGraphics (Part 8)",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-graphics",
+      "head_sha": "0436cc5aa1764574d9dc0373304e74a95bb18d85",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/985",
+      "ci": "IN_PROGRESS",
+      "created_at": "2026-12-01T04:59:30Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 986,
+      "title": "metal: implement HostPresent (Part 9)",
+      "state": "OPEN",
+      "is_draft": true,
+      "branch": "refactor/backend-metal-present",
+      "head_sha": "ad8d57f0ad6c3bee3cf0a7b5f86eb34280410a45",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/986",
+      "ci": "IN_PROGRESS",
+      "created_at": "2026-12-01T05:03:23Z",
+      "merged_at": null,
+      "landed_upstream": false
     }
   ],
   "commits": [
+    {
+      "sha": "ad8d57f0ad6c3bee3cf0a7b5f86eb34280410a45",
+      "short_sha": "ad8d57f",
+      "branch": "refactor/backend-metal-present",
+      "subject": "metal: implement HostPresent for Metal backend",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T10:33:18+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T10:35:02+0530",
+      "status": "passed",
+      "duration_s": 38.86,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.41,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 10:34:23] Watchdog active (wrap_pid=14150, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s",
+          "output_tail": "[2026-12-01 10:34:25] Watchdog active (wrap_pid=14165, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 10:34:27] Watchdog active (wrap_pid=14181, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.88,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.33,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 958 filtered out; finished in 0.26s\n\n\n[2026-12-01 10:34:55] Watchdog active (wrap_pid=14388, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "0436cc5aa1764574d9dc0373304e74a95bb18d85",
+      "short_sha": "0436cc5",
+      "branch": "refactor/backend-metal-graphics",
+      "subject": "metal: implement HostGraphicsBindings and HostGraphics for Metal backend",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T10:29:23+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T10:31:06+0530",
+      "status": "passed",
+      "duration_s": 38.58,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.39,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 10:30:28] Watchdog active (wrap_pid=13101, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s",
+          "output_tail": "[2026-12-01 10:30:30] Watchdog active (wrap_pid=13116, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.09,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 10:30:32] Watchdog active (wrap_pid=13132, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.72,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.25,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 957 filtered out; finished in 0.26s\n\n\n[2026-12-01 10:31:00] Watchdog active (wrap_pid=13347, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.04s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "e526297294a722c98f2a20537d9334eb230355f3",
+      "short_sha": "e526297",
+      "branch": "refactor/backend-metal-compute",
+      "subject": "metal: implement HostPipelines and HostCompute for Metal backend",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T10:23:51+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T10:25:35+0530",
+      "status": "passed",
+      "duration_s": 38.9,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.38,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 10:24:56] Watchdog active (wrap_pid=12007, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s",
+          "output_tail": "[2026-12-01 10:24:58] Watchdog active (wrap_pid=12022, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 10:25:00] Watchdog active (wrap_pid=12038, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.79,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.5,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 956 filtered out; finished in 0.29s\n\n\n[2026-12-01 10:25:28] Watchdog active (wrap_pid=12251, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "ffd631d636bb8599944dba2b888ec6f73f1b8b08",
+      "short_sha": "ffd631d",
+      "branch": "refactor/backend-metal-execution",
+      "subject": "feat(gpu): implement HostExecution heap binding and resolves for MetalHost",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T10:15:23+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T10:16:46+0530",
+      "status": "passed",
+      "duration_s": 38.82,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.41,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 10:16:08] Watchdog active (wrap_pid=10822, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s",
+          "output_tail": "[2026-12-01 10:16:10] Watchdog active (wrap_pid=10837, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.07,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 10:16:12] Watchdog active (wrap_pid=10853, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.86,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.35,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 955 filtered out; finished in 0.26s\n\n\n[2026-12-01 10:16:40] Watchdog active (wrap_pid=11072, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "b266df5696e1c40de41d650e4f6915531c7b5403",
+      "short_sha": "b266df5",
+      "branch": "refactor/backend-metal-render-targets",
+      "subject": "feat(gpu): implement HostRenderTargets clears and UAV fills for MetalHost",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T10:08:39+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T10:10:12+0530",
+      "status": "passed",
+      "duration_s": 38.85,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.4,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 10:09:33] Watchdog active (wrap_pid=9693, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s",
+          "output_tail": "[2026-12-01 10:09:35] Watchdog active (wrap_pid=9708, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 10:09:37] Watchdog active (wrap_pid=9724, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.93,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.28,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 954 filtered out; finished in 0.26s\n\n\n[2026-12-01 10:10:05] Watchdog active (wrap_pid=9933, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "c78069de2385205405ef6705539588f7ed113b13",
+      "short_sha": "c78069d",
+      "branch": "refactor/backend-metal-textures",
+      "subject": "feat(gpu): implement HostTextures copy and barrier ops for MetalHost",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T09:49:22+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T09:51:03+0530",
+      "status": "passed",
+      "duration_s": 39.72,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.47,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 09:50:24] Watchdog active (wrap_pid=8305, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.12,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s",
+          "output_tail": "[2026-12-01 09:50:26] Watchdog active (wrap_pid=8320, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.12,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 09:50:28] Watchdog active (wrap_pid=8336, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 26.54,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.44,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 953 filtered out; finished in 0.28s\n\n\n[2026-12-01 09:50:57] Watchdog active (wrap_pid=8559, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.07s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "53ded9e5c890f47d79629a6c0b1e2e0f6086271d",
+      "short_sha": "53ded9e",
+      "branch": "refactor/backend-metal-descriptors",
+      "subject": "feat(gpu): implement HostDescriptors argument buffer heaps for MetalHost",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T09:38:58+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T09:40:21+0530",
+      "status": "passed",
+      "duration_s": 40.07,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.45,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 09:39:41] Watchdog active (wrap_pid=7063, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s",
+          "output_tail": "[2026-12-01 09:39:44] Watchdog active (wrap_pid=7078, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 09:39:46] Watchdog active (wrap_pid=7094, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 26.82,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.56,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 952 filtered out; finished in 0.32s\n\n\n[2026-12-01 09:40:15] Watchdog active (wrap_pid=7306, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
+    {
+      "sha": "ddf549f6f253b69072a2aa3539ef5494089547c4",
+      "short_sha": "ddf549f",
+      "branch": "refactor/backend-metal-commands",
+      "subject": "feat(gpu): implement HostCommands and execution for MetalHost",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T09:07:25+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T09:08:47+0530",
+      "status": "passed",
+      "duration_s": 39.01,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.42,
+          "summary": "asset policy: 509 files ok",
+          "output_tail": "asset policy: 509 files ok\n\n[2026-12-01 09:08:08] Watchdog active (wrap_pid=5842, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s",
+          "output_tail": "[2026-12-01 09:08:11] Watchdog active (wrap_pid=5857, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s",
+          "output_tail": "[2026-12-01 09:08:13] Watchdog active (wrap_pid=5873, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 26.08,
+          "summary": "969 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-e596eb846f071940)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-ab7b8e92bf1a96b9)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.28,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 951 filtered out; finished in 0.27s\n\n\n[2026-12-01 09:08:41] Watchdog active (wrap_pid=6093, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+        }
+      ]
+    },
     {
       "sha": "b0714716918df827bfd37b74cc458389a999e491",
       "short_sha": "b071471",
@@ -305,7 +929,7 @@
           "exit_code": 0,
           "duration_s": 20.38,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 19.67s",
-          "output_tail": "[2026-12-01 08:41:59] Watchdog active (wrap_pid=1380, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-metal v0.1.0 (<repo>/crates/victory-metal)\n    Checking windows v0.62.2\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-pe v0.1.0 (<repo>/crates/victory-pe)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n   Compiling victory-d3d12 v0.1.0 (<repo>/crates/victory-d3d12)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-game v0.1.0 (<repo>/crates/victory-game)\n    Checking xtask v0.1.0 (<repo>/xtask)\n    Checking victory-dxgi v0.1.0 (<repo>/crates/victory-dxgi)\n    Checking victoryfx-unix v0.1.0 (<repo>/crates/victoryfx-unix)\n    Checking victorymsc v0.1.0 (<repo>/crates/victorymsc)\n    Checking victoryfx v0.1.0 (<repo>/crates/victoryfx)\n    Checking victorymsc-unix v0.1.0 (<repo>/crates/victorymsc-unix)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 19.67s"
+          "output_tail": "[2026-12-01 08:41:59] Watchdog active (wrap_pid=1380, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-metal v0.1.0 (crates/victory-metal)\n    Checking windows v0.62.2\n    Checking victory-core v0.1.0 (crates/victory-core)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-pe v0.1.0 (crates/victory-pe)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n   Compiling victory-d3d12 v0.1.0 (crates/victory-d3d12)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-game v0.1.0 (crates/victory-game)\n    Checking xtask v0.1.0 (xtask)\n    Checking victory-dxgi v0.1.0 (crates/victory-dxgi)\n    Checking victoryfx-unix v0.1.0 (crates/victoryfx-unix)\n    Checking victorymsc v0.1.0 (crates/victorymsc)\n    Checking victoryfx v0.1.0 (crates/victoryfx)\n    Checking victorymsc-unix v0.1.0 (crates/victorymsc-unix)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 19.67s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -315,7 +939,7 @@
           "exit_code": 0,
           "duration_s": 15.81,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.48s",
-          "output_tail": "[2026-12-01 08:42:20] Watchdog active (wrap_pid=1723, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.48s"
+          "output_tail": "[2026-12-01 08:42:20] Watchdog active (wrap_pid=1723, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (crates/victory-core)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.48s"
         },
         {
           "name": "native_tests",
@@ -335,7 +959,7 @@
           "exit_code": 0,
           "duration_s": 19.55,
           "summary": "15 passed, 0 failed, 1 ignored",
-          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 949 filtered out; finished in 5.57s\n\n\n[2026-12-01 08:44:21] Watchdog active (wrap_pid=3302, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.58s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 949 filtered out; finished in 5.57s\n\n\n[2026-12-01 08:44:21] Watchdog active (wrap_pid=3302, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.58s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-9895c3bc71f27e09.exe)"
         }
       ]
     },
@@ -435,7 +1059,7 @@
           "exit_code": 0,
           "duration_s": 11.64,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.92s",
-          "output_tail": "[2026-11-30 22:02:10] Watchdog active (wrap_pid=53232, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.92s"
+          "output_tail": "[2026-11-30 22:02:10] Watchdog active (wrap_pid=53232, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.92s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -500,7 +1124,7 @@
           "exit_code": 0,
           "duration_s": 11.69,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.30s",
-          "output_tail": "[2026-11-30 22:00:27] Watchdog active (wrap_pid=52181, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-pe v0.1.0 (<repo>/crates/victory-pe)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-game v0.1.0 (<repo>/crates/victory-game)\n   Compiling victory-metal v0.1.0 (<repo>/crates/victory-metal)\n    Checking xtask v0.1.0 (<repo>/xtask)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.30s"
+          "output_tail": "[2026-11-30 22:00:27] Watchdog active (wrap_pid=52181, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (crates/victory-core)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-pe v0.1.0 (crates/victory-pe)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-game v0.1.0 (crates/victory-game)\n   Compiling victory-metal v0.1.0 (crates/victory-metal)\n    Checking xtask v0.1.0 (xtask)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.30s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -510,7 +1134,7 @@
           "exit_code": 0,
           "duration_s": 16.61,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.76s",
-          "output_tail": "[2026-11-30 22:00:39] Watchdog active (wrap_pid=52364, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.76s"
+          "output_tail": "[2026-11-30 22:00:39] Watchdog active (wrap_pid=52364, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n    Checking victory-core v0.1.0 (crates/victory-core)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.76s"
         },
         {
           "name": "native_tests",
@@ -760,7 +1384,7 @@
           "exit_code": 0,
           "duration_s": 12.02,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.21s",
-          "output_tail": "[2026-11-30 21:05:22] Watchdog active (wrap_pid=44978, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.21s"
+          "output_tail": "[2026-11-30 21:05:22] Watchdog active (wrap_pid=44978, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.21s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -770,7 +1394,7 @@
           "exit_code": 0,
           "duration_s": 12.01,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.67s",
-          "output_tail": "[2026-11-30 21:05:34] Watchdog active (wrap_pid=45065, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.67s"
+          "output_tail": "[2026-11-30 21:05:34] Watchdog active (wrap_pid=45065, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.67s"
         },
         {
           "name": "native_tests",
@@ -790,7 +1414,7 @@
           "exit_code": 0,
           "duration_s": 26.6,
           "summary": "15 passed, 0 failed, 1 ignored",
-          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 904 filtered out; finished in 0.42s\n\n\n[2026-11-30 21:06:38] Watchdog active (wrap_pid=45688, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.98s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 904 filtered out; finished in 0.42s\n\n\n[2026-11-30 21:06:38] Watchdog active (wrap_pid=45688, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.98s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -890,7 +1514,7 @@
           "exit_code": 0,
           "duration_s": 11.97,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.57s",
-          "output_tail": "[2026-11-30 20:59:55] Watchdog active (wrap_pid=42982, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.57s"
+          "output_tail": "[2026-11-30 20:59:55] Watchdog active (wrap_pid=42982, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.57s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -900,7 +1524,7 @@
           "exit_code": 0,
           "duration_s": 11.51,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.35s",
-          "output_tail": "[2026-11-30 21:00:06] Watchdog active (wrap_pid=43076, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.35s"
+          "output_tail": "[2026-11-30 21:00:06] Watchdog active (wrap_pid=43076, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.35s"
         },
         {
           "name": "native_tests",
@@ -920,7 +1544,7 @@
           "exit_code": 0,
           "duration_s": 27.85,
           "summary": "15 passed, 0 failed, 1 ignored",
-          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 903 filtered out; finished in 0.37s\n\n\n[2026-11-30 21:01:12] Watchdog active (wrap_pid=43621, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.64s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 903 filtered out; finished in 0.37s\n\n\n[2026-11-30 21:01:12] Watchdog active (wrap_pid=43621, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.64s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -1150,7 +1774,7 @@
           "exit_code": 0,
           "duration_s": 5.09,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.94s",
-          "output_tail": "[2026-11-30 18:41:27] Watchdog active (wrap_pid=37876, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.94s"
+          "output_tail": "[2026-11-30 18:41:27] Watchdog active (wrap_pid=37876, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.94s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1160,7 +1784,7 @@
           "exit_code": 0,
           "duration_s": 4.99,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.77s",
-          "output_tail": "[2026-11-30 18:41:32] Watchdog active (wrap_pid=37961, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.77s"
+          "output_tail": "[2026-11-30 18:41:32] Watchdog active (wrap_pid=37961, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.77s"
         },
         {
           "name": "native_tests",
@@ -1215,7 +1839,7 @@
           "exit_code": 0,
           "duration_s": 11.81,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.79s",
-          "output_tail": "[2026-11-30 18:31:25] Watchdog active (wrap_pid=34332, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.79s"
+          "output_tail": "[2026-11-30 18:31:25] Watchdog active (wrap_pid=34332, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.79s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1225,7 +1849,7 @@
           "exit_code": 0,
           "duration_s": 11.94,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.20s",
-          "output_tail": "[2026-11-30 18:31:37] Watchdog active (wrap_pid=34438, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.20s"
+          "output_tail": "[2026-11-30 18:31:37] Watchdog active (wrap_pid=34438, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.20s"
         },
         {
           "name": "native_tests",
@@ -1245,7 +1869,7 @@
           "exit_code": 0,
           "duration_s": 27.72,
           "summary": "15 passed, 0 failed, 1 ignored",
-          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 903 filtered out; finished in 0.33s\n\n\n[2026-11-30 18:36:44] Watchdog active (wrap_pid=35416, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.39s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 903 filtered out; finished in 0.33s\n\n\n[2026-11-30 18:36:44] Watchdog active (wrap_pid=35416, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.39s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -1345,7 +1969,7 @@
           "exit_code": 0,
           "duration_s": 11.83,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.67s",
-          "output_tail": "[2026-11-30 17:49:59] Watchdog active (wrap_pid=29133, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.67s"
+          "output_tail": "[2026-11-30 17:49:59] Watchdog active (wrap_pid=29133, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (crates/victory-core)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.67s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1355,7 +1979,7 @@
           "exit_code": 0,
           "duration_s": 12.01,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s",
-          "output_tail": "[2026-11-30 17:50:11] Watchdog active (wrap_pid=29283, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (<repo>/crates/victory-core)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-pipeline v0.1.0 (<repo>/crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s"
+          "output_tail": "[2026-11-30 17:50:11] Watchdog active (wrap_pid=29283, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-core v0.1.0 (crates/victory-core)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-pipeline v0.1.0 (crates/victory-pipeline)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s"
         },
         {
           "name": "native_tests",
@@ -1440,7 +2064,7 @@
           "exit_code": 0,
           "duration_s": 12.23,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 889 filtered out; finished in 0.32s\n\n\n[2026-11-30 17:46:11] Watchdog active (wrap_pid=28820, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.63s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 889 filtered out; finished in 0.32s\n\n\n[2026-11-30 17:46:11] Watchdog active (wrap_pid=28820, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.63s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -1605,7 +2229,7 @@
           "exit_code": 0,
           "duration_s": 4.54,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.62s",
-          "output_tail": "[2026-11-30 16:41:42] Watchdog active (wrap_pid=24511, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.62s"
+          "output_tail": "[2026-11-30 16:41:42] Watchdog active (wrap_pid=24511, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.62s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1615,7 +2239,7 @@
           "exit_code": 0,
           "duration_s": 4.55,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s",
-          "output_tail": "[2026-11-30 16:41:46] Watchdog active (wrap_pid=24546, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s"
+          "output_tail": "[2026-11-30 16:41:46] Watchdog active (wrap_pid=24546, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s"
         },
         {
           "name": "native_tests",
@@ -1635,7 +2259,7 @@
           "exit_code": 0,
           "duration_s": 11.93,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 889 filtered out; finished in 0.30s\n\n\n[2026-11-30 16:43:01] Watchdog active (wrap_pid=24909, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.11s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 889 filtered out; finished in 0.30s\n\n\n[2026-11-30 16:43:01] Watchdog active (wrap_pid=24909, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.11s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -1670,7 +2294,7 @@
           "exit_code": 0,
           "duration_s": 4.6,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.52s",
-          "output_tail": "[2026-11-30 16:32:48] Watchdog active (wrap_pid=23174, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.52s"
+          "output_tail": "[2026-11-30 16:32:48] Watchdog active (wrap_pid=23174, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.52s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1680,7 +2304,7 @@
           "exit_code": 0,
           "duration_s": 4.62,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s",
-          "output_tail": "[2026-11-30 16:32:53] Watchdog active (wrap_pid=23213, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s"
+          "output_tail": "[2026-11-30 16:32:53] Watchdog active (wrap_pid=23213, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.78s"
         },
         {
           "name": "native_tests",
@@ -1800,7 +2424,7 @@
           "exit_code": 101,
           "duration_s": 2.12,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 16:24:55] Watchdog active (wrap_pid=19870, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:22:1\n   |\n22 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n27 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 0870d47 (refactor(gpu): extend HostPipelines with graphics and mesh pipeline creation)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
+          "output_tail": "[2026-11-30 16:24:55] Watchdog active (wrap_pid=19870, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:22:1\n   |\n22 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n27 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 0870d47 (refactor(gpu): extend HostPipelines with graphics and mesh pipeline creation)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1810,7 +2434,7 @@
           "exit_code": 0,
           "duration_s": 12.14,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.01s",
-          "output_tail": "[2026-11-30 16:24:57] Watchdog active (wrap_pid=19892, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.01s"
+          "output_tail": "[2026-11-30 16:24:57] Watchdog active (wrap_pid=19892, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.01s"
         },
         {
           "name": "native_tests",
@@ -1830,7 +2454,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "error: could not compile `victory-gpu` (lib) due to 1 previous error",
-          "output_tail": "[2026-11-30 16:26:24] Watchdog active (wrap_pid=20510, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: this file contains an unclosed delimiter\n     --> crates/victory-gpu/src/host.rs:12344:33\n      |\n11196 | mod tiled_tests {\n      |                 - unclosed delimiter\n...\n12202 |     fn host_graphics_bindings_and_tables_roundtrip() {\n      |                                                      - unclosed delimiter\n...\n12344 | ... [truncated for diff preview]\n      |                                 ^\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
+          "output_tail": "[2026-11-30 16:26:24] Watchdog active (wrap_pid=20510, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\nerror: this file contains an unclosed delimiter\n     --> crates/victory-gpu/src/host.rs:12344:33\n      |\n11196 | mod tiled_tests {\n      |                 - unclosed delimiter\n...\n12202 |     fn host_graphics_bindings_and_tables_roundtrip() {\n      |                                                      - unclosed delimiter\n...\n12344 | ... [truncated for diff preview]\n      |                                 ^\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
         }
       ]
     },
@@ -1865,7 +2489,7 @@
           "exit_code": 0,
           "duration_s": 11.8,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.39s",
-          "output_tail": "[2026-11-30 16:22:21] Watchdog active (wrap_pid=18363, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-metal v0.1.0 (<repo>/crates/victory-metal)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.39s"
+          "output_tail": "[2026-11-30 16:22:21] Watchdog active (wrap_pid=18363, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-metal v0.1.0 (crates/victory-metal)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.39s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -1875,7 +2499,7 @@
           "exit_code": 0,
           "duration_s": 12.02,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s",
-          "output_tail": "[2026-11-30 16:22:33] Watchdog active (wrap_pid=18507, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-metal v0.1.0 (<repo>/crates/victory-metal)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s"
+          "output_tail": "[2026-11-30 16:22:33] Watchdog active (wrap_pid=18507, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-metal v0.1.0 (crates/victory-metal)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.67s"
         },
         {
           "name": "native_tests",
@@ -1895,7 +2519,7 @@
           "exit_code": 0,
           "duration_s": 32.52,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 888 filtered out; finished in 0.33s\n\n\n[2026-11-30 16:24:17] Watchdog active (wrap_pid=19543, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 25.37s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 888 filtered out; finished in 0.33s\n\n\n[2026-11-30 16:24:17] Watchdog active (wrap_pid=19543, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 25.37s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -1930,7 +2554,7 @@
           "exit_code": 137,
           "duration_s": 12.95,
           "summary": "clippy failed (exit 137)",
-          "output_tail": "[2026-11-30 16:20:28] Watchdog active (wrap_pid=17694, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-metal v0.1.0 (<repo>/crates/victory-metal)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n[2026-11-30 16:20:41] EMERGENCY SHUTDOWN TRIGGERED (no confirmation): macOS memory pressure stayed YELLOW (level=2) for 4s\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17879\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17700\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17694\n[2026-11-30 16:20:41] Shutdown complete: terminated 3 process(es)."
+          "output_tail": "[2026-11-30 16:20:28] Watchdog active (wrap_pid=17694, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-metal v0.1.0 (crates/victory-metal)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n[2026-11-30 16:20:41] EMERGENCY SHUTDOWN TRIGGERED (no confirmation): macOS memory pressure stayed YELLOW (level=2) for 4s\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17879\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17700\n[2026-11-30 16:20:41]   SIGKILL wrapped pid=17694\n[2026-11-30 16:20:41] Shutdown complete: terminated 3 process(es)."
         },
         {
           "name": "clippy_windows_all_features",
@@ -2025,7 +2649,7 @@
           "exit_code": 0,
           "duration_s": 12.79,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 878 filtered out; finished in 0.31s\n\n\n[2026-11-30 16:10:45] Watchdog active (wrap_pid=15969, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.90s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 878 filtered out; finished in 0.31s\n\n\n[2026-11-30 16:10:45] Watchdog active (wrap_pid=15969, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.90s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -2220,7 +2844,7 @@
           "exit_code": 0,
           "duration_s": 27.64,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 875 filtered out; finished in 0.51s\n\n\n[2026-11-30 13:58:29] Watchdog active (wrap_pid=78459, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on package cache\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-game v0.1.0 (<repo>/crates/victory-game)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.46s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 875 filtered out; finished in 0.51s\n\n\n[2026-11-30 13:58:29] Watchdog active (wrap_pid=78459, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on package cache\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-game v0.1.0 (crates/victory-game)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.46s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -2285,7 +2909,7 @@
           "exit_code": 137,
           "duration_s": 38.99,
           "summary": "[2026-11-30 13:56:23] Shutdown complete: terminated 5 process(es).",
-          "output_tail": "[2026-11-30 13:55:44] Watchdog active (wrap_pid=75543, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n[2026-11-30 13:56:22] EMERGENCY SHUTDOWN TRIGGERED (no confirmation): macOS memory pressure stayed YELLOW (level=2) for 4s\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=76170\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=75558\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=75543\n[2026-11-30 13:56:23]   SIGKILL pid=75529 (cargo, rss=15 MiB, cpu=0.0%)\n[2026-11-30 13:56:23]   SIGKILL pid=76182 (wine, rss=4 MiB, cpu=25.2%)\n[2026-11-30 13:56:23] Shutdown complete: terminated 5 process(es)."
+          "output_tail": "[2026-11-30 13:55:44] Watchdog active (wrap_pid=75543, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n[2026-11-30 13:56:22] EMERGENCY SHUTDOWN TRIGGERED (no confirmation): macOS memory pressure stayed YELLOW (level=2) for 4s\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=76170\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=75558\n[2026-11-30 13:56:22]   SIGKILL wrapped pid=75543\n[2026-11-30 13:56:23]   SIGKILL pid=75529 (cargo, rss=15 MiB, cpu=0.0%)\n[2026-11-30 13:56:23]   SIGKILL pid=76182 (wine, rss=4 MiB, cpu=25.2%)\n[2026-11-30 13:56:23] Shutdown complete: terminated 5 process(es)."
         }
       ]
     },
@@ -2320,7 +2944,7 @@
           "exit_code": 0,
           "duration_s": 22.69,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 21.72s",
-          "output_tail": "[2026-11-30 13:26:53] Watchdog active (wrap_pid=59834, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 21.72s"
+          "output_tail": "[2026-11-30 13:26:53] Watchdog active (wrap_pid=59834, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 21.72s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -2330,7 +2954,7 @@
           "exit_code": 0,
           "duration_s": 5.65,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 5.41s",
-          "output_tail": "[2026-11-30 13:27:16] Watchdog active (wrap_pid=60078, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 5.41s"
+          "output_tail": "[2026-11-30 13:27:16] Watchdog active (wrap_pid=60078, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 5.41s"
         },
         {
           "name": "native_tests",
@@ -2350,7 +2974,7 @@
           "exit_code": 0,
           "duration_s": 14.9,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 873 filtered out; finished in 0.42s\n\n\n[2026-11-30 13:28:53] Watchdog active (wrap_pid=61245, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.45s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 873 filtered out; finished in 0.42s\n\n\n[2026-11-30 13:28:53] Watchdog active (wrap_pid=61245, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.45s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -2385,7 +3009,7 @@
           "exit_code": 0,
           "duration_s": 11.56,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.83s",
-          "output_tail": "[2026-11-30 12:53:39] Watchdog active (wrap_pid=51689, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.83s"
+          "output_tail": "[2026-11-30 12:53:39] Watchdog active (wrap_pid=51689, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.83s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -2395,7 +3019,7 @@
           "exit_code": 101,
           "duration_s": 9.12,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 12:53:51] Watchdog active (wrap_pid=51824, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n42 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n49 | >>>>>>> 07d908e (refactor(gpu): move descriptor heap allocation and copies behind HostDescriptors)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib test) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 12:53:51] Watchdog active (wrap_pid=51824, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n42 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n49 | >>>>>>> 07d908e (refactor(gpu): move descriptor heap allocation and copies behind HostDescriptors)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib test) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "native_tests",
@@ -2415,7 +3039,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "error: could not compile `victory-gpu` (lib) due to 1 previous error",
-          "output_tail": "[2026-11-30 12:55:30] Watchdog active (wrap_pid=53194, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: this file contains an unclosed delimiter\n     --> crates/victory-gpu/src/host.rs:12378:33\n      |\n11245 | mod tiled_tests {\n      |                 - unclosed delimiter\n...\n12251 |     fn host_graphics_bindings_and_tables_roundtrip() {\n      |                                                      - unclosed delimiter\n...\n12376 |         let mut pso_desc = D3D12_GRAPHICS_PIPELINE_STATE_DESC {\n      |                                                               - unclosed delimiter\n12377 |             // SAFETY: borrowed for the call.\n12378 | ... [truncated for diff preview]\n      |                                 ^\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
+          "output_tail": "[2026-11-30 12:55:30] Watchdog active (wrap_pid=53194, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\nerror: this file contains an unclosed delimiter\n     --> crates/victory-gpu/src/host.rs:12378:33\n      |\n11245 | mod tiled_tests {\n      |                 - unclosed delimiter\n...\n12251 |     fn host_graphics_bindings_and_tables_roundtrip() {\n      |                                                      - unclosed delimiter\n...\n12376 |         let mut pso_desc = D3D12_GRAPHICS_PIPELINE_STATE_DESC {\n      |                                                               - unclosed delimiter\n12377 |             // SAFETY: borrowed for the call.\n12378 | ... [truncated for diff preview]\n      |                                 ^\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
         }
       ]
     },
@@ -2525,7 +3149,7 @@
           "exit_code": 0,
           "duration_s": 14.61,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.94s",
-          "output_tail": "[2026-11-30 12:38:04] Watchdog active (wrap_pid=45699, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.94s"
+          "output_tail": "[2026-11-30 12:38:04] Watchdog active (wrap_pid=45699, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.94s"
         },
         {
           "name": "native_tests",
@@ -2545,7 +3169,7 @@
           "exit_code": 101,
           "duration_s": 4.44,
           "summary": "error: could not compile `victory-gpu` (lib) due to 3 previous errors",
-          "output_tail": "[2026-11-30 12:40:03] Watchdog active (wrap_pid=47274, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/draw.rs:1620:29\n     |\n1620 |             crate::backend::HostExecution::set_descriptor_heaps(list, &heap_refs);\n     |                             ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/draw.rs:3285:25\n     |\n3285 |         crate::backend::HostExecution::execute_indirect(\n     |                         ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/list.rs:1339:25\n     |\n1339 |         crate::backend::HostExecution::resolve_subresource(\n     |                         ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nFor more information about this error, try `rustc --explain E0433`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
+          "output_tail": "[2026-11-30 12:40:03] Watchdog active (wrap_pid=47274, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/draw.rs:1620:29\n     |\n1620 |             crate::backend::HostExecution::set_descriptor_heaps(list, &heap_refs);\n     |                             ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/draw.rs:3285:25\n     |\n3285 |         crate::backend::HostExecution::execute_indirect(\n     |                         ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nerror[E0433]: cannot find `HostExecution` in `backend`\n    --> crates/victory-gpu/src/list.rs:1339:25\n     |\n1339 |         crate::backend::HostExecution::resolve_subresource(\n     |                         ^^^^^^^^^^^^^ could not find `HostExecution` in `backend`\n\nFor more information about this error, try `rustc --explain E0433`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
         }
       ]
     },
@@ -2610,7 +3234,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "warning: build failed, waiting for other jobs to finish...",
-          "output_tail": "   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: mismatched closing delimiter: `]`\n    --> crates/victory-gpu/src/backend.rs:1447:26\n     |\n1447 | mod backend_switch_tests {\n     |                          ^ unclosed delimiter\n...\n1479 |             ]\n     |             ^ mismatched closing delimiter\n\nerror: mismatched closing delimiter: `)`\n    --> crates/victory-gpu/src/backend.rs:893:41\n     |\n 893 |     impl HostGraphics for RecordingList {\n     |                                         ^ unclosed delimiter\n...\n1480 |         );\n     |         ^ mismatched closing delimiter\n\nerror: this file contains an unclosed delimiter\n    --> crates/victory-gpu/src/backend.rs:1483:3\n     |\n 572 | pub(crate) struct HostRect {\n     |                            - unclosed delimiter\n...\n1483 | }\n     |  ^\n\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\nerror: mismatched closing delimiter: `]`\n    --> crates/victory-gpu/src/backend.rs:1447:26\n     |\n1447 | mod backend_switch_tests {\n     |                          ^ unclosed delimiter\n...\n1479 |             ]\n     |             ^ mismatched closing delimiter\n\nerror: mismatched closing delimiter: `)`\n    --> crates/victory-gpu/src/backend.rs:893:41\n     |\n 893 |     impl HostGraphics for RecordingList {\n     |                                         ^ unclosed delimiter\n...\n1480 |         );\n     |         ^ mismatched closing delimiter\n\nerror: this file contains an unclosed delimiter\n    --> crates/victory-gpu/src/backend.rs:1483:3\n     |\n 572 | pub(crate) struct HostRect {\n     |                            - unclosed delimiter\n...\n1483 | }\n     |  ^\n\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors\nwarning: build failed, waiting for other jobs to finish..."
         }
       ]
     },
@@ -2710,7 +3334,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 09:12:31] Watchdog active (wrap_pid=10923, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:12:31] Watchdog active (wrap_pid=10923, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "clippy_windows_all_features",
@@ -2720,7 +3344,7 @@
           "exit_code": 101,
           "duration_s": 2.09,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 09:12:33] Watchdog active (wrap_pid=10968, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:12:33] Watchdog active (wrap_pid=10968, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "native_tests",
@@ -2775,7 +3399,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "error: unexpected closing delimiter: `}`",
-          "output_tail": "[2026-11-30 09:10:52] Watchdog active (wrap_pid=9381, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: unexpected closing delimiter: `}`\n   --> crates/victory-gpu/src/backend.rs:314:1\n    |\n269 | pub(crate) trait HostCommands {\n    |                               - this opening brace...\n...\n310 | }\n    | - ...matches this closing brace\n...\n314 | }\n    | ^ unexpected closing delimiter\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:10:52] Watchdog active (wrap_pid=9381, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: unexpected closing delimiter: `}`\n   --> crates/victory-gpu/src/backend.rs:314:1\n    |\n269 | pub(crate) trait HostCommands {\n    |                               - this opening brace...\n...\n310 | }\n    | - ...matches this closing brace\n...\n314 | }\n    | ^ unexpected closing delimiter\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "clippy_windows_all_features",
@@ -2785,7 +3409,7 @@
           "exit_code": 101,
           "duration_s": 2.1,
           "summary": "error: unexpected closing delimiter: `}`",
-          "output_tail": "[2026-11-30 09:10:54] Watchdog active (wrap_pid=9426, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: unexpected closing delimiter: `}`\n   --> crates/victory-gpu/src/backend.rs:314:1\n    |\n269 | pub(crate) trait HostCommands {\n    |                               - this opening brace...\n...\n310 | }\n    | - ...matches this closing brace\n...\n314 | }\n    | ^ unexpected closing delimiter\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:10:54] Watchdog active (wrap_pid=9426, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: unexpected closing delimiter: `}`\n   --> crates/victory-gpu/src/backend.rs:314:1\n    |\n269 | pub(crate) trait HostCommands {\n    |                               - this opening brace...\n...\n310 | }\n    | - ...matches this closing brace\n...\n314 | }\n    | ^ unexpected closing delimiter\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "native_tests",
@@ -2805,7 +3429,7 @@
           "exit_code": 101,
           "duration_s": 2.11,
           "summary": "error: could not compile `victory-gpu` (lib) due to 1 previous error",
-          "output_tail": "[2026-11-30 09:12:25] Watchdog active (wrap_pid=10839, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
+          "output_tail": "[2026-11-30 09:12:25] Watchdog active (wrap_pid=10839, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/backend.rs:20:1\n   |\n20 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n29 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n...\n32 | >>>>>>> 2e7678b (refactor(gpu): add VICTORY_HOST backend selection switch and HostBackend trait)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error"
         }
       ]
     },
@@ -2840,7 +3464,7 @@
           "exit_code": 101,
           "duration_s": 4.77,
           "summary": "error: expected expression, found `>>`",
-          "output_tail": "     |   ^^ expected expression\n\nerror[E0308]: arguments to this method are incorrect\n     --> crates/victory-gpu/src/texture.rs:648:36\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                    ^^^^^^^^^^^^^^^^^\n      |\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:54\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                      ^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:75\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                                           ^^^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: method defined here\n     --> ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-0.62.2/src/Windows/Win32/Graphics/Direct3D12/mod.rs:12174:19\n      |\n12174 |     pub unsafe fn CopyTextureRegion(&self, pdst: *const D3D12_TEXTURE_COPY_LOCATION, dstx: u32, dsty: u32, dstz: u32, psrc: *cons...\n      |                   ^^^^^^^^^^^^^^^^^\n\nFor more information about this error, try `rustc --explain E0308`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
+          "output_tail": "     |   ^^ expected expression\n\nerror[E0308]: arguments to this method are incorrect\n     --> crates/victory-gpu/src/texture.rs:648:36\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                    ^^^^^^^^^^^^^^^^^\n      |\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:54\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                      ^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:75\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                                           ^^^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: method defined here\n     --> <home>/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-0.62.2/src/Windows/Win32/Graphics/Direct3D12/mod.rs:12174:19\n      |\n12174 |     pub unsafe fn CopyTextureRegion(&self, pdst: *const D3D12_TEXTURE_COPY_LOCATION, dstx: u32, dsty: u32, dstz: u32, psrc: *cons...\n      |                   ^^^^^^^^^^^^^^^^^\n\nFor more information about this error, try `rustc --explain E0308`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
         },
         {
           "name": "clippy_windows_all_features",
@@ -2850,7 +3474,7 @@
           "exit_code": 101,
           "duration_s": 4.43,
           "summary": "error: expected expression, found `>>`",
-          "output_tail": "     |   ^^ expected expression\n\nerror[E0308]: arguments to this method are incorrect\n     --> crates/victory-gpu/src/texture.rs:648:36\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                    ^^^^^^^^^^^^^^^^^\n      |\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:54\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                      ^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:75\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                                           ^^^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: method defined here\n     --> ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-0.62.2/src/Windows/Win32/Graphics/Direct3D12/mod.rs:12174:19\n      |\n12174 |     pub unsafe fn CopyTextureRegion(&self, pdst: *const D3D12_TEXTURE_COPY_LOCATION, dstx: u32, dsty: u32, dstz: u32, psrc: *cons...\n      |                   ^^^^^^^^^^^^^^^^^\n\nFor more information about this error, try `rustc --explain E0308`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
+          "output_tail": "     |   ^^ expected expression\n\nerror[E0308]: arguments to this method are incorrect\n     --> crates/victory-gpu/src/texture.rs:648:36\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                    ^^^^^^^^^^^^^^^^^\n      |\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:54\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                      ^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: expected `*const D3D12_TEXTURE_COPY_LOCATION`, found `&TextureCopyLocation<'_, ID3D12Resource>`\n     --> crates/victory-gpu/src/texture.rs:648:75\n      |\n  648 |                 unsafe { list.list.CopyTextureRegion(&to, 0, band.top, 0, &from, None) };\n      |                                                                           ^^^^^\n      = note: expected raw pointer `*const windows::Win32::Graphics::Direct3D12::D3D12_TEXTURE_COPY_LOCATION`\n                   found reference `&backend::TextureCopyLocation<'_, windows::Win32::Graphics::Direct3D12::ID3D12Resource>`\nnote: method defined here\n     --> <home>/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/windows-0.62.2/src/Windows/Win32/Graphics/Direct3D12/mod.rs:12174:19\n      |\n12174 |     pub unsafe fn CopyTextureRegion(&self, pdst: *const D3D12_TEXTURE_COPY_LOCATION, dstx: u32, dsty: u32, dstz: u32, psrc: *cons...\n      |                   ^^^^^^^^^^^^^^^^^\n\nFor more information about this error, try `rustc --explain E0308`.\nerror: could not compile `victory-gpu` (lib) due to 3 previous errors"
         },
         {
           "name": "native_tests",
@@ -2870,7 +3494,7 @@
           "exit_code": 0,
           "duration_s": 29.3,
           "summary": "12 passed, 0 failed, 1 ignored",
-          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 859 filtered out; finished in 0.36s\n\n\n[2026-11-30 09:08:55] Watchdog active (wrap_pid=8000, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n   Compiling victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 22.39s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 13 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 859 filtered out; finished in 0.36s\n\n\n[2026-11-30 09:08:55] Watchdog active (wrap_pid=8000, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Blocking waiting for file lock on build directory\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n   Compiling victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 22.39s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -2905,7 +3529,7 @@
           "exit_code": 0,
           "duration_s": 5.13,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.06s",
-          "output_tail": "[2026-11-30 09:02:47] Watchdog active (wrap_pid=4245, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.06s"
+          "output_tail": "[2026-11-30 09:02:47] Watchdog active (wrap_pid=4245, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.06s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -2915,7 +3539,7 @@
           "exit_code": 0,
           "duration_s": 5.5,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.87s",
-          "output_tail": "[2026-11-30 09:02:52] Watchdog active (wrap_pid=4330, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.87s"
+          "output_tail": "[2026-11-30 09:02:52] Watchdog active (wrap_pid=4330, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.87s"
         },
         {
           "name": "native_tests",
@@ -2970,7 +3594,7 @@
           "exit_code": 101,
           "duration_s": 4.71,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 09:00:40] Watchdog active (wrap_pid=2048, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (<repo>/crates/victory-formats)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:19:1\n   |\n19 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n23 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n24 | use crate::backend::{BufferState, HostCommands, HostCompute, HostGpu, HostMemory, TitleBuffer};\n25 | >>>>>>> 33c38ce (refactor(gpu): move compute dispatches and bindings behind HostCompute)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:00:40] Watchdog active (wrap_pid=2048, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-formats v0.1.0 (crates/victory-formats)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:19:1\n   |\n19 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n23 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n24 | use crate::backend::{BufferState, HostCommands, HostCompute, HostGpu, HostMemory, TitleBuffer};\n25 | >>>>>>> 33c38ce (refactor(gpu): move compute dispatches and bindings behind HostCompute)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "clippy_windows_all_features",
@@ -2980,7 +3604,7 @@
           "exit_code": 101,
           "duration_s": 4.41,
           "summary": "error: encountered diff marker",
-          "output_tail": "[2026-11-30 09:00:44] Watchdog active (wrap_pid=2121, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (<repo>/crates/victory-shader)\n    Checking victory-loader v0.1.0 (<repo>/crates/victory-loader)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:19:1\n   |\n19 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n23 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n24 | use crate::backend::{BufferState, HostCommands, HostCompute, HostGpu, HostMemory, TitleBuffer};\n25 | >>>>>>> 33c38ce (refactor(gpu): move compute dispatches and bindings behind HostCompute)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
+          "output_tail": "[2026-11-30 09:00:44] Watchdog active (wrap_pid=2121, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-shader v0.1.0 (crates/victory-shader)\n    Checking victory-loader v0.1.0 (crates/victory-loader)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\nerror: encountered diff marker\n  --> crates/victory-gpu/src/host.rs:19:1\n   |\n19 | <<<<<<< HEAD\n   | ^^^^^^^ between this marker and `=======` is the code that you are merging into\n...\n23 | =======\n   | ------- between this marker and `>>>>>>>` is the incoming code\n24 | use crate::backend::{BufferState, HostCommands, HostCompute, HostGpu, HostMemory, TitleBuffer};\n25 | >>>>>>> 33c38ce (refactor(gpu): move compute dispatches and bindings behind HostCompute)\n   | ^^^^^^^ this marker concludes the conflict region\n   |\n   = note: conflict markers indicate that a merge was started but could not be completed due to merge conflicts\n           to resolve a conflict, keep only the code you want and then delete the lines containing conflict markers\n   = help: if you are in a merge, the top section is the code you already had checked out and the bottom section is the new code\n           if you are in a rebase, the top section is the code being rebased onto and the bottom section is the code you had checked out which is being rebased\n   = note: for an explanation on these markers from the `git` documentation, visit <https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging#_checking_out_conflicts>\n\nerror: could not compile `victory-gpu` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish..."
         },
         {
           "name": "native_tests",
@@ -3035,7 +3659,7 @@
           "exit_code": 0,
           "duration_s": 4.49,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s",
-          "output_tail": "[2026-11-30 00:17:59] Watchdog active (wrap_pid=69285, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s"
+          "output_tail": "[2026-11-30 00:17:59] Watchdog active (wrap_pid=69285, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3045,7 +3669,7 @@
           "exit_code": 0,
           "duration_s": 4.48,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.26s",
-          "output_tail": "[2026-11-30 00:18:03] Watchdog active (wrap_pid=69345, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.26s"
+          "output_tail": "[2026-11-30 00:18:03] Watchdog active (wrap_pid=69345, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.26s"
         },
         {
           "name": "native_tests",
@@ -3100,7 +3724,7 @@
           "exit_code": 0,
           "duration_s": 4.79,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.27s",
-          "output_tail": "[2026-11-30 00:07:33] Watchdog active (wrap_pid=64681, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.27s"
+          "output_tail": "[2026-11-30 00:07:33] Watchdog active (wrap_pid=64681, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.27s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3110,7 +3734,7 @@
           "exit_code": 0,
           "duration_s": 4.5,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.30s",
-          "output_tail": "[2026-11-30 00:07:38] Watchdog active (wrap_pid=64750, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.30s"
+          "output_tail": "[2026-11-30 00:07:38] Watchdog active (wrap_pid=64750, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.30s"
         },
         {
           "name": "native_tests",
@@ -3165,7 +3789,7 @@
           "exit_code": 0,
           "duration_s": 4.48,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s",
-          "output_tail": "[2026-11-29 23:58:52] Watchdog active (wrap_pid=61106, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s"
+          "output_tail": "[2026-11-29 23:58:52] Watchdog active (wrap_pid=61106, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3175,7 +3799,7 @@
           "exit_code": 0,
           "duration_s": 4.46,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.25s",
-          "output_tail": "[2026-11-29 23:58:56] Watchdog active (wrap_pid=61174, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.25s"
+          "output_tail": "[2026-11-29 23:58:56] Watchdog active (wrap_pid=61174, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.25s"
         },
         {
           "name": "native_tests",
@@ -3230,7 +3854,7 @@
           "exit_code": 0,
           "duration_s": 4.45,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s",
-          "output_tail": "[2026-11-29 23:50:08] Watchdog active (wrap_pid=58036, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s"
+          "output_tail": "[2026-11-29 23:50:08] Watchdog active (wrap_pid=58036, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.17s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3240,7 +3864,7 @@
           "exit_code": 0,
           "duration_s": 4.44,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.18s",
-          "output_tail": "[2026-11-29 23:50:13] Watchdog active (wrap_pid=58090, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.18s"
+          "output_tail": "[2026-11-29 23:50:13] Watchdog active (wrap_pid=58090, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.18s"
         },
         {
           "name": "native_tests",
@@ -3295,7 +3919,7 @@
           "exit_code": 0,
           "duration_s": 4.45,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.22s",
-          "output_tail": "[2026-11-29 23:40:35] Watchdog active (wrap_pid=52776, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.22s"
+          "output_tail": "[2026-11-29 23:40:35] Watchdog active (wrap_pid=52776, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.22s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3305,7 +3929,7 @@
           "exit_code": 0,
           "duration_s": 4.46,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.21s",
-          "output_tail": "[2026-11-29 23:40:39] Watchdog active (wrap_pid=52844, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.21s"
+          "output_tail": "[2026-11-29 23:40:39] Watchdog active (wrap_pid=52844, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.21s"
         },
         {
           "name": "native_tests",
@@ -3360,7 +3984,7 @@
           "exit_code": 0,
           "duration_s": 4.41,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.07s",
-          "output_tail": "[2026-11-29 23:25:14] Watchdog active (wrap_pid=47627, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.07s"
+          "output_tail": "[2026-11-29 23:25:14] Watchdog active (wrap_pid=47627, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.07s"
         },
         {
           "name": "clippy_windows_all_features",
@@ -3370,7 +3994,7 @@
           "exit_code": 0,
           "duration_s": 4.41,
           "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s",
-          "output_tail": "[2026-11-29 23:25:19] Watchdog active (wrap_pid=47681, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Checking victory-hle v0.1.0 (<repo>/crates/victory-hle)\n    Checking victory v0.1.0 (<repo>/apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s"
+          "output_tail": "[2026-11-29 23:25:19] Watchdog active (wrap_pid=47681, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Checking victory-gpu v0.1.0 (crates/victory-gpu)\n    Checking victory-hle v0.1.0 (crates/victory-hle)\n    Checking victory v0.1.0 (apps/victory)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.13s"
         },
         {
           "name": "native_tests",
@@ -3455,7 +4079,7 @@
           "exit_code": 0,
           "duration_s": 9.95,
           "summary": "11 passed, 0 failed, 0 ignored",
-          "output_tail": "running 11 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 833 filtered out; finished in 0.28s\n\n\n[2026-11-29 22:17:47] Watchdog active (wrap_pid=39920, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.72s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 11 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 833 filtered out; finished in 0.28s\n\n\n[2026-11-29 22:17:47] Watchdog active (wrap_pid=39920, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.72s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
@@ -3520,7 +4144,7 @@
           "exit_code": 0,
           "duration_s": 12.58,
           "summary": "11 passed, 0 failed, 0 ignored",
-          "output_tail": "running 11 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 833 filtered out; finished in 0.32s\n\n\n[2026-11-29 21:58:41] Watchdog active (wrap_pid=35093, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (<repo>/crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.96s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
+          "output_tail": "running 11 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 833 filtered out; finished in 0.32s\n\n\n[2026-11-29 21:58:41] Watchdog active (wrap_pid=35093, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n   Compiling victory-gpu v0.1.0 (crates/victory-gpu)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.96s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-4e0eb0938adb2f1a.exe)"
         }
       ]
     },
