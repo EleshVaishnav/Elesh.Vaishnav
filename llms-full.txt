@@ -52,9 +52,10 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #985 (`HostGraphicsBindings` & `HostGraphics`, Draft & CI Green)**: Graphics root arguments, fixed-function pipeline state, vertex/index buffers, draws, and mesh dispatches.
 - **PR #986 (`HostPresent`, Draft & CI Green)**: `CAMetalLayer`-backed frame presentation and headless fallback behind `HostPresent`.
 - **PR #992 (`XTaskQueueTerminate` Wait & Deferred Callback, Ready)**: Coordinates `XTaskQueueTerminate` `wait` blocking and asynchronous `wait == false` termination callback invocation with active in-flight queue callbacks.
+- **PR #993 (`capture` via `HostTextures`, Ready)**: Parameterizes `capture::read_back` and `capture::probe` over `HostTextures` (`copy_texture_region`, `TextureCopyLocation`, `TextureFootprint`, `TextureBox`).
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (67 verified commits + 27 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (68 verified commits + 28 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
