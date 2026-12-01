@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "VIctory-macOS",
-  "updated_at": "2026-12-01T13:11:29+0530",
+  "updated_at": "2026-12-01T13:29:14+0530",
   "environment": {
     "chip": "Apple M5",
     "ram": "16 GB",
@@ -382,13 +382,91 @@
       "branch": "refactor/backend-twin-copy",
       "head_sha": "57b7f75b455b697b2a2238ef0875c75a719b4cb6",
       "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/997",
-      "ci": "IN_PROGRESS",
+      "ci": "SUCCESS",
       "created_at": "2026-12-01T07:39:56Z",
+      "merged_at": null,
+      "landed_upstream": false
+    },
+    {
+      "number": 998,
+      "title": "refactor(gpu): move ambient_estimate test copies and barriers behind HostTextures",
+      "state": "OPEN",
+      "is_draft": false,
+      "branch": "refactor/backend-ambient-tests-trait",
+      "head_sha": "505c8052373902c27d1aa1aaaa919774b1dfc471",
+      "url": "https://github.com/pragyaangaur/VIctory-macOS/pull/998",
+      "ci": "IN_PROGRESS",
+      "created_at": "2026-12-01T07:57:36Z",
       "merged_at": null,
       "landed_upstream": false
     }
   ],
   "commits": [
+    {
+      "sha": "505c8052373902c27d1aa1aaaa919774b1dfc471",
+      "short_sha": "505c805",
+      "branch": "refactor/backend-ambient-tests-trait",
+      "subject": "refactor(gpu): move ambient_estimate test copies and barriers behind HostTextures",
+      "author": "Elesh Vaishnav",
+      "committed_at": "2026-12-01T13:27:31+05:30",
+      "dirty_worktree": true,
+      "dirty_count": 1,
+      "verified_at": "2026-12-01T13:29:14+0530",
+      "status": "passed",
+      "duration_s": 39.0,
+      "checks": [
+        {
+          "name": "asset_policy",
+          "label": "Asset Policy (xtask)",
+          "command": "cargo xtask policy",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.4,
+          "summary": "asset policy: 508 files ok",
+          "output_tail": "asset policy: 508 files ok\n\n[2026-12-01 13:28:35] Watchdog active (wrap_pid=25678, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)"
+        },
+        {
+          "name": "clippy_windows",
+          "label": "Windows Clippy",
+          "command": "cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.11,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s",
+          "output_tail": "[2026-12-01 13:28:38] Watchdog active (wrap_pid=25694, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s"
+        },
+        {
+          "name": "clippy_windows_all_features",
+          "label": "Windows Clippy (--all-features)",
+          "command": "cargo clippy --workspace --all-targets --all-features --target x86_64-pc-windows-gnullvm -- -D warnings",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 2.1,
+          "summary": "Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s",
+          "output_tail": "[2026-12-01 13:28:40] Watchdog active (wrap_pid=25710, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s"
+        },
+        {
+          "name": "native_tests",
+          "label": "Native Rust Tests",
+          "command": "cargo test --workspace --no-fail-fast",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 25.98,
+          "summary": "971 passed, 0 failed, 25 ignored",
+          "output_tail": "     Running tests/no_dll_planting.rs (target/debug/deps/no_dll_planting-d0449be2f99802e7)\n     Running tests/wine_views.rs (target/debug/deps/wine_views-c1ea04b6e03f7d85)\n     Running unittests src/lib.rs (target/debug/deps/victory_loader-9f928ab53079e12d)\n     Running tests/crash_log.rs (target/debug/deps/crash_log-db7f38c27bb5c454)\n     Running tests/load_probe.rs (target/debug/deps/load_probe-589a93eb21fd7314)\n     Running tests/title_dlls.rs (target/debug/deps/title_dlls-d6393645aae80898)\n     Running unittests src/lib.rs (target/debug/deps/victory_metal-320b47abd8c9b382)\n     Running tests/debug.rs (target/debug/deps/debug-505b1ce1414e7b85)\n     Running tests/framegen.rs (target/debug/deps/framegen-b17112192bbc2487)\n     Running tests/no_copy.rs (target/debug/deps/no_copy-0a91e673404a8642)\n     Running unittests src/lib.rs (target/debug/deps/victory_pe-ea350f5fe1d996fc)\n     Running unittests src/lib.rs (target/debug/deps/victory_pipeline-483bae5e8b13b6b7)\n     Running unittests src/lib.rs (target/debug/deps/victory_shader-301d2252d95da05e)\n     Running tests/resource_tracking.rs (target/debug/deps/resource_tracking-f50c448406c00deb)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx-747ac41b995dca6c)\n     Running unittests src/lib.rs (target/debug/deps/victoryfx_unix-fefa63ab659f1daf)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc-1701191b1321d5e6)\n     Running unittests src/lib.rs (target/debug/deps/victorymsc_unix-d259ddd5336912a5)\n     Running unittests src/main.rs (target/debug/deps/xtask-96d587232f9552d6)\n   Doc-tests victory_core\n   Doc-tests victory_d3d12\n   Doc-tests victory_formats\n   Doc-tests victory_game\n   Doc-tests victory_gpu\n   Doc-tests victory_hle\n   Doc-tests victory_loader\n   Doc-tests victory_metal\n   Doc-tests victory_pe\n   Doc-tests victory_pipeline\n   Doc-tests victory_shader"
+        },
+        {
+          "name": "wine_gpu_tests",
+          "label": "Wine + D3DMetal GPU Tests",
+          "command": "WINEDLLOVERRIDES=d3d12,d3d12core,dxgi=b tools/macos/test-wine.sh -p victory-gpu --lib list::tests -- --test-threads=1",
+          "status": "passed",
+          "exit_code": 0,
+          "duration_s": 6.38,
+          "summary": "15 passed, 0 failed, 1 ignored",
+          "output_tail": "running 16 tests\ntest list::tests::allocate_upload_survives_early_reset_and_release_while_held_on_gpu ... ok\ntest list::tests::buffer_barrier_skippable_covers_read_only_and_begin_only ... ok\ntest list::tests::buffer_uav_skip_is_opt_in ... ok\ntest list::tests::enhanced_barrier_groups_filter_noops_and_accumulate_masks ... ok\ntest list::tests::every_inline_command_falls_back_to_the_table ... ok\ntest list::tests::indirect_argument_and_count_ranges_stay_inside_the_named_buffer ... ok\ntest list::tests::indirect_method_keeps_both_console_list_slots ... ok\ntest list::tests::indirect_single_argument_records_use_their_declared_stride ... ok\ntest list::tests::list_upload_commits_only_its_required_extent ... ignored, requires a real D3D12 device and a GPU readback\ntest list::tests::list_upload_respects_windows_commit_granularity ... ok\ntest list::tests::lists_bind_the_initial_pipeline_on_creation ... ok\ntest list::tests::read_only_transitions_need_both_states_read_only ... ok\ntest list::tests::resolve_queries_rejects_overflowing_offset ... ok\ntest list::tests::restart_failure_leaves_every_slot_untouched ... ok\ntest list::tests::restart_replaces_held_slots_and_returns_the_last_held_one ... ok\ntest list::tests::unordered_access_clears_have_the_same_slots_in_both_layouts ... ok\n\ntest result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 949 filtered out; finished in 0.28s\n\n\n[2026-12-01 13:29:08] Watchdog active (wrap_pid=25929, poll=2s, min_free=15%, max_swap=4096MiB, max_rss=9216MiB, max_task_cpu=850%)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.05s\n     Running unittests src/lib.rs (target/x86_64-pc-windows-gnullvm/debug/deps/victory_gpu-5d1ad607ec34305b.exe)"
+        }
+      ]
+    },
     {
       "sha": "57b7f75b455b697b2a2238ef0875c75a719b4cb6",
       "short_sha": "57b7f75",

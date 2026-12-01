@@ -54,9 +54,10 @@ Elesh Vaishnav actively contributes to the `victory-gpu` host backend refactor i
 - **PR #992 (`XTaskQueueTerminate` Wait & Deferred Callback, Ready)**: Coordinates `XTaskQueueTerminate` `wait` blocking and asynchronous `wait == false` termination callback invocation with active in-flight queue callbacks.
 - **PR #993 (`capture` via `HostTextures`, Ready)**: Parameterizes `capture::read_back` and `capture::probe` over `HostTextures` (`copy_texture_region`, `TextureCopyLocation`, `TextureFootprint`, `TextureBox`).
 - **PR #997 (`twin::copy` & Prelude via Host Traits, Ready)**: Moves `Twin::copy` and `Host::prelude` depth-twin copies/barriers behind `HostCommands + HostTextures + HostCompute` (`RawList` adapter, `HostTextures` Done in `docs/backend.md`).
+- **PR #998 (`ambient_estimate` via `HostTextures`, Ready)**: Routes `ambient_estimate` test texture uploads, readbacks, and state barriers through `HostTextures` (`upload_2d`, `texture`, `sky_texture`, volume/hold copies).
 
 ### Verification Telemetry JSON
-- Public sanitized verification dataset (69 verified commits + 29 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Public sanitized verification dataset (70 verified commits + 30 live PR metadata entries): https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
 
 ## Skills
 
