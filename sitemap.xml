@@ -1,10 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eleshvaishnav.github.io/Eleshvaishnav/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <!-- PINTEREST_SITEMAP_START -->
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/a8/ce/b9/a8ceb9870210355f5d707c46cf8fffbc.jpg</image:loc>
+      <image:title>#wallpaper #aesthetic #aesthetic cores #livelifelove #Y2KCore #AestheticPFP #Y2KStyle #RetroVibes #2000sFashion #DigitalNostalgia #PFPIdeas #Y2KInspo #VintageAesthetic #CyberY2K #chicotobeeelsh</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/18/f0/e0/18f0e0412851c36f6d8364e183dad33c.jpg</image:loc>
+      <image:title>Elesh Vaishnav Nokia core #NokiaY2K #Y2KCore #NostalgiaTech #RetroGadgets #2000sAesthetic #TechThrowback #VintageVibes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/7b/9c/fe/7b9cfeafa7be37a91a81e288ca2c541b.jpg</image:loc>
+      <image:title>wallpaper aesthetic aesthetic cores livelifelove</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/f0/88/f6/f088f62ed63cbdbc805f3e7c60131fdb.jpg</image:loc>
+      <image:title>#CreativeProfilePics #AestheticSelfie #ProfilePicTrends #VisualAesthetics #AestheticMood #ProfilePictureInspiration #ChicProfilePics #AestheticArt #ProfilePicStyle</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/c4/6a/b4/c46ab4c82b97b6dcf6336b1f6df1cdc8.jpg</image:loc>
+      <image:title>He is Elesh Vaishnav aka the lightning emperor from jodhpur, tech savvy, showcasing pfp ideas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://i.pinimg.com/736x/23/94/66/23946607f3f3ac8a22cc161359144c62.jpg</image:loc>
+      <image:title>Pinterest Pin by Elesh Vaishnav</image:title>
+    </image:image>
+    <!-- PINTEREST_SITEMAP_END -->
   </url>
   <url>
     <loc>https://eleshvaishnav.github.io/Eleshvaishnav/llms.txt</loc>
