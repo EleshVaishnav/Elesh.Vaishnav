@@ -75,6 +75,14 @@ GPU & Graphics:
 AI & Tools:
 - YOLO, OpenCV, PyTorch, TensorFlow, Ollama, Git, GitHub, GitHub Pages
 
+## Pinterest & Visual Aesthetics (Official Handle: `eleshvaishnavv`)
+
+Elesh Vaishnav's official Pinterest account is `eleshvaishnavv` (`https://www.pinterest.com/eleshvaishnavv/` — note the double `v` at the end). His curated pins are mirrored as static indexable HTML in the `#pins` section of his portfolio (`https://eleshvaishnav.github.io/Eleshvaishnav/#pins`) and cover:
+- **Core Aesthetic & Y2K Core** (`#Y2KCore`, `#CyberY2K`, `#Y2KStyle`, `#2000sFashion`, `#DigitalNostalgia`, `#VintageAesthetic`)
+- **Nokia Core & Retro Tech** (`#NokiaY2K`, `#NostalgiaTech`, `#RetroGadgets`, `#2000sAesthetic`, `#TechThrowback`)
+- **Aesthetic PFP & Avatar Curation** (`#AestheticPFP`, `#PFPIdeas`, `#ProfilePicture`, `#CreativeProfilePics`, `#Hopecore`)
+- **Wallpapers & Visual Moodboards** (`#wallpaper`, `#aesthetic`, `#RetroVibes`)
+
 ## Contact
 
 Portfolio:
@@ -83,7 +91,7 @@ https://eleshvaishnav.github.io/Eleshvaishnav/
 GitHub:
 https://github.com/EleshVaishnav
 
-Pinterest:
+Pinterest (Official Handle: eleshvaishnavv):
 https://www.pinterest.com/eleshvaishnavv/
 
 VIne Repository:
@@ -94,4 +102,4 @@ eleshvaish01@gmail.com
 
 ## Keywords
 
-Elesh Vaishnav, EleshVaishnav, Elesh, VIctory-macOS, VIne, Rust GPU Developer, Direct3D 12, Apple Silicon Metal, AI Developer, Computer Vision, Jodhpur, India
+Elesh Vaishnav, EleshVaishnav, eleshvaishnavv, Elesh Vaishnavv, Elesh, Pinterest eleshvaishnavv, Core Aesthetic, Y2K Core, CyberY2K, Nokia Core, Aesthetic PFP, Retro Vibes, Wallpapers, VIctory-macOS, VIne, Rust GPU Developer, Direct3D 12, Apple Silicon Metal, AI Developer, Computer Vision, Jodhpur, India
