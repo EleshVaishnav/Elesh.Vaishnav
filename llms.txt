@@ -16,6 +16,7 @@ Interests:
 - Projects: https://eleshvaishnav.github.io/Eleshvaishnav/#projects
 - Verification Log: https://eleshvaishnav.github.io/Eleshvaishnav/#verification
 - Verification JSON: https://eleshvaishnav.github.io/Eleshvaishnav/data/victory-verification.json
+- Pinterest Pins: https://eleshvaishnav.github.io/Eleshvaishnav/#pins
 - Contact: https://eleshvaishnav.github.io/Eleshvaishnav/#contact
 
 ## Featured Work
@@ -27,7 +28,7 @@ Interests:
 ## Profiles & Repositories
 
 - GitHub Profile: https://github.com/EleshVaishnav
-- Pinterest: https://www.pinterest.com/eleshvaishnavv/
+- Pinterest (Official Handle: eleshvaishnavv): https://www.pinterest.com/eleshvaishnavv/ — Y2K core, Nokia retro tech, wallpaper aesthetics, and creative PFP pins (mirrored at https://eleshvaishnav.github.io/Eleshvaishnav/#pins).
 - VIne Repository: https://github.com/EleshVaishnav/VIne
 - Upstream VIctory-macOS PRs: https://github.com/pragyaangaur/VIctory-macOS/pulls?q=is%3Apr+author%3AEleshVaishnav
 - Full Context (`llms-full.txt`): https://eleshvaishnav.github.io/Eleshvaishnav/llms-full.txt
