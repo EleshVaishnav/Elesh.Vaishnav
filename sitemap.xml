@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eleshvaishnav.github.io/Eleshvaishnav/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <!-- PINTEREST_SITEMAP_START -->
@@ -29,7 +29,7 @@
     </image:image>
     <image:image>
       <image:loc>https://i.pinimg.com/736x/23/94/66/23946607f3f3ac8a22cc161359144c62.jpg</image:loc>
-      <image:title>Pinterest Pin by Elesh Vaishnav</image:title>
+      <image:title>Pinterest Pin by Elesh Vaishnav (eleshvaishnavv)</image:title>
     </image:image>
     <!-- PINTEREST_SITEMAP_END -->
   </url>
