@@ -595,16 +595,16 @@ button {
 /* ── LEFT QUADRANT: WORK ── */
 .work-systems {
   position: absolute;
-  left: 270px;
-  top: 1340px;
-  width: 440px;
+  left: 250px;
+  top: 1360px;
+  width: 560px;
 }
 
 .folders-row {
   display: flex;
-  gap: 24px;
-  margin-top: 24px;
-  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+  flex-wrap: nowrap;
 }
 
 .mac-folder {
